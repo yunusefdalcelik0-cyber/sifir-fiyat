@@ -208,7 +208,7 @@ function renderList(){
     const d = it.prevPrice ? it.price-it.prevPrice : 0;
     const chg = d ? `<span class="chg ${d<0?"down":"up"}">${d<0?"▼":"▲"} ${fmt(Math.abs(d))}</span>` : "";
     const href = /^https?:\/\//.test(it.url||"") ? esc(it.url) : "#";
-    const bAge = DATA.brands[it.brand]?.updatedAt;
+    const bAge = it.updatedAt || it.seenAt || DATA.brands[it.brand]?.updatedAt;
     return `<a class="row" href="${href}" target="_blank" rel="noopener nofollow">
       <div class="thumb" style="background:${colorOf(it.brand)}">${esc(it.brand[0])}</div>
       <div><div class="t1">${esc(it.brand)} ${esc(it.model)}</div><div class="t2">${esc(it.version)}${it.gearbox?` · ${esc(it.gearbox)}`:""}</div></div>
@@ -229,12 +229,12 @@ function renderList(){
 
 function renderNotices(){
   const n = [];
-  if (DATA.demo) n.push("Bu sayfada şu an <b>örnek veri</b> var. Fiyat çekici ilk kez çalıştığında gerçek fiyatlarla otomatik değişecek.");
+  if (DATA.demo) n.push("Bu sayfada şu an <b>örnek veri</b> var. Yönetim sayfasından kendi fiyatlarınızı kaydedince bu uyarı kalkar.");
   const bad = Object.entries(DATA.brands||{}).filter(([,v])=>v.status!=="ok").map(([k])=>k);
   if (bad.length && !DATA.demo) n.push(`Şu markaların fiyatı son denemede güncellenemedi, eski değerler gösteriliyor: <b>${bad.map(esc).join(", ")}</b>.`);
-  if (DATA.updatedAt && !DATA.demo && Date.now()-new Date(DATA.updatedAt) > 3*3600e3) n.push("Fiyatlar 3 saatten uzun süredir yenilenmedi.");
+  
   $("notices").innerHTML = n.map(t=>`<div class="notice">${t}</div>`).join("");
-  $("foot").innerHTML = `Son kontrol: ${DATA.updatedAt? esc(new Date(DATA.updatedAt).toLocaleString("tr-TR")) + " (" + esc(ago(DATA.updatedAt)) + ")" : "–"} · Fiyatlar üreticilerin kendi sitelerindeki liste fiyatlarıdır; kampanya, vergi ve bayi farkları nedeniyle gerçek satış fiyatı değişebilir. Kesin fiyat için üreticiye/bayiye danışın.`;
+  $("foot").innerHTML = `Son güncelleme: ${DATA.updatedAt? esc(new Date(DATA.updatedAt).toLocaleString("tr-TR")) + " (" + esc(ago(DATA.updatedAt)) + ")" : "–"} · Fiyatlar üreticilerin kendi sitelerindeki liste fiyatlarıdır; kampanya, vergi ve bayi farkları nedeniyle gerçek satış fiyatı değişebilir. Kesin fiyat için üreticiye/bayiye danışın.`;
 }
 
 function renderAll(){ writeHash(); renderFilters(); renderList(); }

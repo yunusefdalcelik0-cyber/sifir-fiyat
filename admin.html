@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SıfırFiyat – Fiyat Yönetimi</title>
+<style>
+:root{--yellow:#ffe800;--navy:#1b2a49;--ink:#222;--muted:#6b7280;--line:#d9dce1;--bg:#f4f5f7;--card:#fff;--red:#b91c1c;--green:#15803d}
+@media (prefers-color-scheme:dark){:root{--ink:#e8e9ec;--muted:#9aa1ad;--line:#2d3340;--bg:#12151b;--card:#1a1e27;--red:#f87171;--green:#4ade80}}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--yellow);color:var(--navy);border-bottom:2px solid #e6d200}
+.bar{max-width:1300px;margin:0 auto;padding:10px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px}.logo span{background:var(--navy);color:var(--yellow);padding:0 6px;border-radius:4px;margin:0 6px 0 2px}
+.bar a{color:var(--navy);font-weight:600}
+main{max-width:1300px;margin:0 auto;padding:14px 16px 80px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:12px}
+.card h3{margin:0 0 8px;font-size:14px}
+details summary{cursor:pointer;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:10px}
+label.f{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
+input,select,textarea,button{font:inherit;color:inherit}
+input,select,textarea{padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);width:100%}
+button{padding:8px 14px;border:1px solid var(--navy);background:var(--card);border-radius:6px;cursor:pointer;font-weight:600}
+button.primary{background:var(--navy);color:var(--yellow)}
+button.danger{border-color:var(--red);color:var(--red)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>input{width:auto;flex:1;min-width:140px}
+.row>input[type=checkbox]{flex:none;min-width:0;width:auto}
+.hint{color:var(--muted);font-size:12px;margin-top:6px}
+textarea{min-height:110px;font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.wrap{overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:1100px}
+th{background:var(--navy);color:#fff;text-align:left;padding:8px;font-size:12px;position:sticky;top:0}
+td{padding:3px 4px;border-bottom:1px solid var(--line)}
+td input,td select{padding:5px 6px;border-color:transparent;background:transparent}
+td input:focus,td select:focus{border-color:var(--navy);background:var(--card)}
+td.p input{text-align:right;font-weight:700;width:130px}
+td.x{width:40px;text-align:center}
+td.x button{padding:2px 8px;border-color:transparent;color:var(--red)}
+.bad input.req{border-color:var(--red)}
+.status{position:fixed;left:0;right:0;bottom:0;background:var(--navy);color:#fff;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;z-index:5}
+.status .msg{font-weight:600}.status .ok{color:#86efac}.status .err{color:#fca5a5}
+.dirty{color:var(--yellow)}
+</style>
+</head>
+<body>
+<header><div class="bar"><div class="logo">Sıfır<span>Fiyat</span>Yönetim</div><a href="./">← Siteyi gör</a></div></header>
+<main>
+
+<div class="card">
+  <details id="settings">
+    <summary>1) GitHub bağlantısı (kaydetmek için bir kez doldurulur)</summary>
+    <div class="grid">
+      <label class="f">Depo (kullanıcı/depo)<input id="repo" placeholder="kullaniciadi/sifir-fiyat"></label>
+      <label class="f">Dal<input id="branch" value="main"></label>
+      <label class="f">Erişim anahtarı (token)<input id="token" type="password" placeholder="github_pat_..." autocomplete="off"></label>
+    </div>
+    <label class="row" style="margin-top:8px"><input type="checkbox" id="remember" style="width:auto;flex:none"> Bu bilgisayarda hatırla (ortak bilgisayarda işaretleme)</label>
+    <div class="hint">Token'ı sadece sen bilirsin; sayfayı herkes açabilir ama token olmadan kimse kaydedemez. Token oluşturma adımları rehberde.</div>
+  </details>
+</div>
+
+<div class="card">
+  <h3>2) Excel'den toplu ekle / güncelle</h3>
+  <textarea id="paste" placeholder="Excel'de satırları kopyalayıp buraya yapıştırın.&#10;Sütun sırası:  Marka | Model | Versiyon | Yakıt | Fiyat | Segment (isteğe bağlı)&#10;Örnek:  Renault	Clio	1.0 TCe 90 Joy	Benzin	1.545.000	B"></textarea>
+  <div class="row" style="margin-top:8px"><button id="doPaste" class="primary" type="button">Tabloya ekle</button>
+  <span class="hint" id="pasteMsg">Aynı marka+model+versiyon varsa fiyatı güncellenir. Yakıt ve segment boşsa otomatik tahmin edilir.</span></div>
+</div>
+
+<div class="card">
+  <h3>3) Toplu fiyat değişikliği</h3>
+  <div class="row"><select id="bulkBrand" style="width:auto;min-width:160px"></select>
+  <input id="bulkPct" inputmode="decimal" placeholder="% (örn. 5 veya -3)" style="max-width:170px">
+  <button id="doBulk" type="button">Uygula</button>
+  <span class="hint">Seçilen markanın tüm fiyatlarına yüzde ekler/çıkarır (100 TL'ye yuvarlanır).</span></div>
+</div>
+
+<div class="row" style="margin-bottom:10px">
+  <button id="add" class="primary" type="button">+ Yeni satır</button>
+  <input id="filter" type="search" placeholder="Tabloda ara (marka / model)" style="max-width:320px">
+  <button id="dl" type="button">JSON indir</button>
+  <span class="hint" id="count"></span>
+</div>
+
+<div class="wrap"><table>
+<thead><tr><th>Marka</th><th>Model</th><th>Versiyon</th><th>Yakıt</th><th>Vites</th><th>Segment</th><th>Fiyat (TL)</th><th>Link (isteğe bağlı)</th><th></th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<datalist id="brandlist"></datalist>
+</main>
+
+<div class="status"><div class="msg" id="msg">Yükleniyor…</div><div class="row"><span class="dirty" id="dirty"></span><button id="save" class="primary" type="button" style="border-color:var(--yellow)">GitHub'a kaydet</button></div></div>
+
+<script>
+(function(){
+"use strict";
+const SEG_RULES = [["F", ["7 serisi", "8 serisi", "\\bi7\\b", "\\bs[- ]?serisi\\b", "\\bs[- ]?class\\b", "\\beqs\\b", "\\ba8\\b", "model s\\b", "model x\\b", "\\bpanamera\\b", "\\btaycan\\b", "\\bcullinan\\b"]], ["E", ["5 serisi", "\\bi5\\b", "\\bx5\\b", "\\bx6\\b", "\\bix\\b(?!\\d)", "\\be[- ]?serisi\\b", "\\be[- ]?class\\b", "\\bgle\\b", "\\beqe\\b", "\\ba6\\b", "\\bq7\\b", "\\bq8\\b", "\\bs90\\b", "\\bxc90\\b", "\\bev9\\b", "\\btouareg\\b", "land cruiser", "\\brx\\b", "grand cherokee", "\\bhan\\b", "\\btang\\b"]], ["D", ["3 serisi", "4 serisi", "\\bi4\\b", "\\bx3\\b", "\\bix3\\b", "\\bc[- ]?serisi\\b", "\\bc[- ]?class\\b", "\\bglc\\b", "\\ba4\\b", "\\ba5\\b", "\\bq5\\b", "\\bs60\\b", "\\bv60\\b", "\\bxc60\\b", "\\bpassat\\b", "\\barteon\\b", "\\bid\\.?7\\b", "\\bsuperb\\b", "\\bkodiaq\\b", "\\binsignia\\b", "\\b508\\b", "\\b5008\\b", "\\bc5 x\\b", "\\bmustang\\b", "\\bexplorer\\b", "\\bcr-v\\b", "\\bsportage hev\\b", "\\bsorento\\b", "\\bev6\\b", "\\bsanta fe\\b", "\\bioniq ?[56]\\b", "\\brav4\\b", "\\bcamry\\b", "\\bbz4x\\b", "\\bx-trail\\b", "\\bariya\\b", "\\bcx-5\\b", "\\bcx-60\\b", "mazda ?6", "\\btarraco\\b", "\\btavascan\\b", "\\bnx\\b", "model [3y]\\b", "\\bt10f\\b", "\\bseal\\b", "\\bsealion\\b", "\\btiggo 8\\b", "\\brafale\\b", "\\bespace\\b", "\\btalisman\\b", "\\bwrangler\\b", "\\benyaq\\b", "\\bgrandland x\\b"]], ["C", ["1 serisi", "2 serisi", "\\bx1\\b", "\\bix1\\b", "\\bix2\\b", "\\bx2\\b", "\\ba[- ]?serisi\\b", "\\ba[- ]?class\\b", "\\bcla\\b", "\\bgla\\b", "\\bglb\\b", "\\beqa\\b", "\\beqb\\b", "\\ba3\\b", "\\bq3\\b", "\\bq4\\b", "\\bxc40\\b", "\\bec40\\b", "\\bex40\\b", "\\bux\\b", "\\bgolf\\b", "\\bid\\.?[34]\\b", "\\bid\\.?5\\b", "\\btiguan\\b", "\\boctavia\\b", "\\bkaroq\\b", "\\belroq\\b", "\\bastra\\b", "\\bgrandland\\b", "\\b308\\b", "\\b3008\\b", "\\b408\\b", "\\bc4\\b", "\\bc4 x\\b", "\\bc5 aircross\\b", "\\bfocus\\b", "\\bkuga\\b", "\\bcivic\\b", "\\bhr-v\\b", "\\bzr-v\\b", "\\bceed\\b", "\\bxceed\\b", "\\bsportage\\b", "\\bniro\\b", "\\bev3\\b", "\\bi30\\b", "\\belantra\\b", "\\btucson\\b", "\\bcorolla\\b", "\\bc-hr\\b", "\\bleon\\b", "\\bateca\\b", "\\bformentor\\b", "\\bborn\\b", "\\bqashqai\\b", "\\bleaf\\b", "mazda ?3", "\\bcx-30\\b", "\\bs-cross\\b", "\\bcountryman\\b", "\\bcompass\\b", "\\bmegane\\b", "\\bmégane\\b", "\\baustral\\b", "\\bkadjar\\b", "\\barkana\\b", "\\bscenic\\b", "\\bscénic\\b", "\\bboreal\\b", "\\bduster\\b", "\\bbigster\\b", "\\begea\\b", "\\btipo\\b", "\\blinea\\b", "\\bt10x\\b", "\\bmg ?4\\b", "\\bmg ?hs\\b", "\\bhs\\b", "\\batto ?3\\b", "\\bdolphin\\b", "\\btiggo 7\\b", "\\bomoda\\b", "\\bscala\\b", "\\bdacia ?bigster\\b", "\\bid\\. ?buzz\\b", "\\bvitara\\b(?! b)"]], ["B", ["\\bclio\\b", "\\bcaptur\\b", "\\bsymbioz\\b", "\\btaliant\\b", "\\brenault ?5\\b", "\\br5\\b", "\\bsandero\\b", "\\blogan\\b", "\\bjogger\\b", "\\bgrande panda\\b", "\\bpanda\\b", "\\b600\\b", "\\bi20\\b", "\\bbayon\\b", "\\binster\\b", "\\bkona\\b", "\\byaris\\b", "\\bpolo\\b", "\\bt-cross\\b", "\\bt-roc\\b", "\\btaigo\\b", "\\bfabia\\b", "\\bkamiq\\b", "\\bcorsa\\b", "\\bmokka\\b", "\\bfrontera\\b", "\\b208\\b", "\\be-?208\\b", "\\b2008\\b", "\\be-?2008\\b", "\\bc3\\b", "\\bc3 aircross\\b", "\\be-?c3\\b", "\\bfiesta\\b", "\\bpuma\\b", "\\bjazz\\b", "\\brio\\b", "\\bstonic\\b", "\\bibiza\\b", "\\barona\\b", "\\bmicra\\b", "\\bjuke\\b", "mazda ?2", "\\bswift\\b", "\\bcooper\\b", "\\bavenger\\b", "\\brenegade\\b", "\\bzs\\b", "\\bmg ?3\\b", "\\batto ?2\\b", "\\btiggo 4\\b", "\\bec3\\b", "\\be vitara\\b", "\\bex30\\b", "\\btogo\\b", "\\bpulse\\b"]], ["A", ["\\b500e?\\b", "\\bami\\b", "\\baygo\\b", "\\bpicanto\\b", "\\bi10\\b", "\\bspring\\b", "\\btwingo\\b", "\\b108\\b", "\\bc1\\b", "\\bup!?\\b", "\\bcitigo\\b", "\\bmii\\b", "\\btopolino\\b"]]];
+const SEGS = ["A","B","C","D","E","F"], FUELS = ["Benzin","Dizel","Hibrit","Plug-in Hibrit","Elektrik"], GEARS = ["Manuel","Otomatik"];
+const COMMON = ["Renault","Dacia","Fiat","Toyota","Hyundai","Volkswagen","Škoda","Opel","Peugeot","Citroën","Ford","Honda","Kia","SEAT","Cupra","Nissan","Chery","Togg","BYD","MG","Tesla","BMW","Mercedes-Benz","Audi","Volvo","Mazda","Suzuki","MINI","Jeep","Lexus"];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const RX = SEG_RULES.map(([s,p]) => [s, new RegExp(p.join("|"), "i")]);
+const segFor = (model, version) => { for (const src of [model, model+" "+version]) for (const [s,rx] of RX) if (rx.test(src)) return s; return ""; };
+function fuelFor(t){ t = t.toLowerCase();
+  if (/plug[- ]?in|phev/.test(t)) return "Plug-in Hibrit";
+  if (/hibrit|hybrid|\bhev\b|mhev/.test(t)) return "Hibrit";
+  if (/elektrik|electric|\bev\b|\bkwh\b|\bbev\b/.test(t)) return "Elektrik";
+  if (/dizel|diesel|\bdci\b|\btdi\b|bluehdi|crdi|\bcdti\b|multijet/.test(t)) return "Dizel";
+  if (/benzin|\btsi\b|\btce\b|t-gdi|\bmpi\b|puretech|ecoboost|\btfsi\b|\blpg\b|turbo/.test(t)) return "Benzin";
+  return ""; }
+const newId = () => "m" + Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+const nowIso = () => new Date().toISOString().replace(/\.\d+Z$/, "+00:00");
+const fmt = n => n ? Number(n).toLocaleString("tr-TR") : "";
+const digits = s => { const n = parseInt(String(s).replace(/[^\d]/g,""),10); return isNaN(n) ? 0 : n; };
+const same = (a,b) => `${a.brand}|${a.model}|${a.version}`.toLowerCase() === `${b.brand}|${b.model}|${b.version}`.toLowerCase();
+
+const st = { items: [], orig: new Map(), sha: null, dirty: false, demo: false };
+function say(t, cls){ const m = $("msg"); m.textContent = t; m.className = "msg " + (cls||""); }
+function setDirty(v){ st.dirty = v; $("dirty").textContent = v ? "● Kaydedilmemiş değişiklikler var" : ""; }
+window.addEventListener("beforeunload", e => { if (st.dirty){ e.preventDefault(); e.returnValue = ""; } });
+
+// ---- ayarlar
+function cfgLoad(){
+  let o = {}; try { o = JSON.parse(localStorage.getItem("sf_cfg")||"{}"); } catch(e){}
+  let repo = o.repo || "";
+  if (!repo && /\.github\.io$/.test(location.hostname)){
+    const seg = location.pathname.split("/").filter(Boolean)[0];
+    if (seg) repo = location.hostname.split(".")[0] + "/" + seg;
+  }
+  $("repo").value = repo; $("branch").value = o.branch || "main"; $("token").value = o.token || ""; $("remember").checked = !!o.token;
+  if (!o.token) $("settings").open = true;
+}
+function cfgSave(){
+  const o = { repo: $("repo").value.trim(), branch: $("branch").value.trim() || "main" };
+  if ($("remember").checked) o.token = $("token").value.trim();
+  try { localStorage.setItem("sf_cfg", JSON.stringify(o)); } catch(e){}
+}
+const cfg = () => ({ repo: $("repo").value.trim(), branch: $("branch").value.trim() || "main", token: $("token").value.trim() });
+
+// ---- veri
+function b64enc(s){ const b = new TextEncoder().encode(s); let bin = ""; for (const x of b) bin += String.fromCharCode(x); return btoa(bin); }
+function b64dec(s){ const bin = atob(s.replace(/\s/g,"")); const b = Uint8Array.from(bin, c => c.charCodeAt(0)); return new TextDecoder().decode(b); }
+const ghHeaders = t => ({ "Authorization": "Bearer " + t, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" });
+function ghErr(r){ return r.status===401 ? "Token geçersiz veya süresi dolmuş." : r.status===403 ? "Token'ın bu depoya yazma izni yok (Contents: Read and write)." : r.status===404 ? "Depo/dal bulunamadı (depo adını ve token'ın bu depoya erişimini kontrol edin)." : r.status===409||r.status===422 ? "Başka bir değişiklik araya girdi. Sayfayı yenileyip tekrar deneyin." : "GitHub hatası: " + r.status; }
+
+function adopt(data){
+  st.demo = !!data.demo;
+  st.items = (data.items||[]).map(i => ({...i, id: i.id || newId(), _auto: false}));
+  st.orig = new Map(st.items.map(i => [i.id, i.price]));
+  render(); setDirty(false);
+}
+async function load(){
+  const c = cfg();
+  try {
+    if (c.token && c.repo){
+      const r = await fetch(`https://api.github.com/repos/${c.repo}/contents/data/prices.json?ref=${encodeURIComponent(c.branch)}`, { headers: ghHeaders(c.token), cache: "no-store" });
+      if (!r.ok) throw new Error(ghErr(r));
+      const j = await r.json(); st.sha = j.sha; adopt(JSON.parse(b64dec(j.content)));
+      say(`${st.items.length} satır yüklendi (GitHub'dan, güncel).`, "ok"); return;
+    }
+    const r = await fetch("data/prices.json?t=" + Date.now()); if (!r.ok) throw new Error("data/prices.json okunamadı");
+    adopt(await r.json());
+    say(`${st.items.length} satır yüklendi. Kaydetmek için GitHub bağlantısını doldurun.`);
+  } catch(e){ say("Yüklenemedi: " + e.message, "err"); }
+}
+
+// ---- tablo
+function visible(){
+  const q = $("filter").value.trim().toLocaleLowerCase("tr-TR");
+  return q ? st.items.filter(i => `${i.brand} ${i.model} ${i.version}`.toLocaleLowerCase("tr-TR").includes(q)) : st.items;
+}
+const opts = (list, cur, blank) => `<option value="">${blank}</option>` + list.map(x => `<option ${x===cur?"selected":""}>${esc(x)}</option>`).join("");
+function render(){
+  const names = [...new Set([...COMMON, ...st.items.map(i=>i.brand).filter(Boolean)])].sort((a,b)=>a.localeCompare(b,"tr"));
+  $("brandlist").innerHTML = names.map(n => `<option value="${esc(n)}">`).join("");
+  const present = [...new Set(st.items.map(i=>i.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"tr"));
+  const keep = $("bulkBrand").value;
+  $("bulkBrand").innerHTML = present.map(n => `<option ${n===keep?"selected":""}>${esc(n)}</option>`).join("");
+  const list = visible(), shown = list.slice(0, 300);
+  $("rows").innerHTML = shown.map(i => `<tr data-id="${esc(i.id)}">
+    <td><input class="req" data-f="brand" list="brandlist" value="${esc(i.brand)}"></td>
+    <td><input class="req" data-f="model" value="${esc(i.model)}"></td>
+    <td><input data-f="version" value="${esc(i.version)}"></td>
+    <td><select data-f="fuel">${opts(FUELS, i.fuel, "—")}</select></td>
+    <td><select data-f="gearbox">${opts(GEARS, i.gearbox, "—")}</select></td>
+    <td><select data-f="segment">${opts(SEGS, i.segment, "?")}</select></td>
+    <td class="p"><input class="req" data-f="price" inputmode="numeric" value="${fmt(i.price)}"></td>
+    <td><input data-f="url" placeholder="https://..." value="${esc(i.url||"")}"></td>
+    <td class="x"><button type="button" data-del title="Sil">✕</button></td></tr>`).join("");
+  $("count").textContent = `${st.items.length} satır` + (list.length > shown.length ? ` · ilk ${shown.length} gösteriliyor, aramayı daraltın` : list.length !== st.items.length ? ` · ${list.length} eşleşme` : "");
+}
+$("rows").addEventListener("input", e => {
+  const f = e.target.dataset.f; if (!f || e.target.tagName === "SELECT") return;
+  const it = st.items.find(i => i.id === e.target.closest("tr").dataset.id); if (!it) return;
+  it[f] = f === "price" ? digits(e.target.value) : e.target.value;
+  if ((f === "model" || f === "version") && (!it.segment || it._auto)){
+    const s = segFor(it.model||"", it.version||""); it.segment = s; it._auto = !!s;
+    e.target.closest("tr").querySelector('[data-f="segment"]').value = s;
+  }
+  if ((f === "model" || f === "version") && !it.fuel){ const fu = fuelFor(`${it.model} ${it.version}`); if (fu){ it.fuel = fu; e.target.closest("tr").querySelector('[data-f="fuel"]').value = fu; } }
+  setDirty(true);
+});
+$("rows").addEventListener("change", e => {
+  const f = e.target.dataset.f; if (!f) return;
+  const it = st.items.find(i => i.id === e.target.closest("tr").dataset.id); if (!it) return;
+  if (e.target.tagName === "SELECT"){ it[f] = e.target.value; if (f === "segment") it._auto = false; setDirty(true); }
+  if (f === "brand") render();
+});
+$("rows").addEventListener("focusout", e => { if (e.target.dataset.f === "price") e.target.value = fmt(digits(e.target.value)); });
+$("rows").addEventListener("click", e => {
+  if (!e.target.matches("[data-del]")) return;
+  const id = e.target.closest("tr").dataset.id, it = st.items.find(i => i.id === id);
+  if (!confirm(`${it.brand} ${it.model} silinsin mi?`)) return;
+  st.items = st.items.filter(i => i.id !== id); setDirty(true); render();
+});
+$("filter").addEventListener("input", render);
+$("add").addEventListener("click", () => {
+  $("filter").value = "";
+  st.items.unshift({ id: newId(), brand: "", model: "", version: "", fuel: "", gearbox: "", segment: "", price: 0, url: "", _auto: true });
+  setDirty(true); render(); document.querySelector('#rows [data-f="brand"]').focus();
+});
+
+// ---- Excel'den yapıştır
+$("doPaste").addEventListener("click", () => {
+  const lines = $("paste").value.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  let added = 0, updated = 0, skipped = 0;
+  for (const line of lines){
+    const cells = (line.includes("\t") ? line.split("\t") : line.split(/;|\|/)).map(c => c.trim());
+    let pi = -1;
+    cells.forEach((c, i) => { if (/^[\d.\s,₺]*(TL)?$/i.test(c) && digits(c) >= 100000) pi = i; });
+    if (pi < 2){ skipped++; continue; }
+    const price = digits(cells[pi]);
+    const [brand, model, ...mid] = cells.slice(0, pi);
+    let version = "", fuel = "";
+    for (const m of mid){ if (FUELS.some(f => f.toLowerCase() === m.toLowerCase())) fuel = FUELS.find(f => f.toLowerCase() === m.toLowerCase()); else version = version ? version + " " + m : m; }
+    const segCell = (cells[pi+1] || "").toUpperCase();
+    const row = { brand, model, version, price };
+    const ex = st.items.find(i => same(i, row));
+    if (ex){ ex.price = price; if (fuel) ex.fuel = fuel; updated++; continue; }
+    st.items.push({ id: newId(), brand, model, version, fuel: fuel || fuelFor(`${model} ${version}`), gearbox: "", segment: SEGS.includes(segCell) ? segCell : segFor(model, version), price, url: "", _auto: !SEGS.includes(segCell) });
+    added++;
+  }
+  $("pasteMsg").textContent = `${added} eklendi, ${updated} güncellendi` + (skipped ? `, ${skipped} satır anlaşılamadı (fiyat sütunu bulunamadı)` : "") + ". Kontrol edip 'GitHub'a kaydet'e basın.";
+  if (added || updated){ $("paste").value = ""; setDirty(true); render(); }
+});
+
+// ---- toplu zam
+$("doBulk").addEventListener("click", () => {
+  const brand = $("bulkBrand").value, pct = parseFloat($("bulkPct").value.replace(",", "."));
+  if (!brand || isNaN(pct)) return say("Marka seçin ve yüzdeyi yazın (örn. 5 veya -3).", "err");
+  const list = st.items.filter(i => i.brand === brand);
+  if (!confirm(`${brand} markasındaki ${list.length} aracın fiyatı %${pct} değişsin mi?`)) return;
+  list.forEach(i => { i.price = Math.round(i.price * (1 + pct/100) / 100) * 100; });
+  setDirty(true); render(); say(`${brand}: ${list.length} fiyat güncellendi (henüz kaydedilmedi).`);
+});
+
+// ---- kaydet
+function build(){
+  const errs = [], out = [], ts = nowIso();
+  st.items.forEach((i, n) => {
+    if (!i.brand && !i.model && !i.price) return; // tamamen boş satırı atla
+    const brand = (i.brand||"").trim(), model = (i.model||"").trim();
+    if (!brand || !model || !(i.price > 0)){ errs.push(`${n+1}. satır: marka, model ve fiyat zorunlu (${brand} ${model})`); return; }
+    const o = { id: i.id, brand, model, version: (i.version||"").trim(), fuel: i.fuel || null, gearbox: i.gearbox || null,
+      segment: i.segment || null, price: i.price, url: (i.url||"").trim() || null };
+    const before = st.orig.get(i.id);
+    if (before === undefined){ o.updatedAt = ts; }
+    else if (before !== i.price){ o.prevPrice = before; o.changedAt = ts; o.updatedAt = ts; }
+    else { o.prevPrice = i.prevPrice ?? null; o.changedAt = i.changedAt ?? null; o.updatedAt = i.updatedAt || i.seenAt || ts; }
+    out.push(o);
+  });
+  out.sort((a,b) => a.brand.localeCompare(b.brand,"tr") || a.model.localeCompare(b.model,"tr") || a.price - b.price);
+  return { errs, json: { updatedAt: ts, demo: false, manual: true, brands: {}, items: out } };
+}
+$("dl").addEventListener("click", () => {
+  const { errs, json } = build(); if (errs.length) return say(errs[0], "err");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(json, null, 1)], {type:"application/json"}));
+  a.download = "prices.json"; a.click(); URL.revokeObjectURL(a.href);
+});
+$("save").addEventListener("click", async () => {
+  const c = cfg(); cfgSave();
+  if (!c.repo || !c.token){ $("settings").open = true; return say("Önce GitHub bağlantısını (depo ve token) doldurun.", "err"); }
+  const { errs, json } = build(); if (errs.length) return say(errs[0] + (errs.length > 1 ? ` (+${errs.length-1} hata daha)` : ""), "err");
+  if (!json.items.length && !confirm("Tablo boş. Tüm fiyatlar silinecek, emin misiniz?")) return;
+  $("save").disabled = true; say("Kaydediliyor…");
+  try {
+    const url = `https://api.github.com/repos/${c.repo}/contents/data/prices.json`;
+    if (!st.sha){ const g = await fetch(`${url}?ref=${encodeURIComponent(c.branch)}`, { headers: ghHeaders(c.token), cache: "no-store" }); if (g.ok) st.sha = (await g.json()).sha; else if (g.status !== 404) throw new Error(ghErr(g)); }
+    const body = { message: "Fiyatlar elle güncellendi", content: b64enc(JSON.stringify(json, null, 1)), branch: c.branch };
+    if (st.sha) body.sha = st.sha;
+    const r = await fetch(url, { method: "PUT", headers: { ...ghHeaders(c.token), "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    if (!r.ok) throw new Error(ghErr(r));
+    st.sha = (await r.json()).content.sha;
+    adopt(json); say("Kaydedildi ✓ Site 1-2 dakika içinde yenilenir.", "ok");
+  } catch(e){ say("Kaydedilemedi: " + e.message, "err"); }
+  $("save").disabled = false;
+});
+
+["repo","branch","token"].forEach(id => $(id).addEventListener("change", () => { cfgSave(); st.sha = null; }));
+$("token").addEventListener("change", load);
+cfgLoad(); load();
+})();
+</script>
+</body>
+</html>
