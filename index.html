@@ -1,276 +1,1217 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SıfırFiyat – Sıfır Araç Fiyatları</title>
-<meta name="description" content="Tüm markaların sıfır otomobil liste fiyatları tek sayfada. Saatlik güncellenir; segmente, markaya ve yakıta göre filtreleyin.">
-<style>
-:root{
-  --yellow:#ffe800; --navy:#1b2a49; --ink:#222; --muted:#6b7280; --line:#e3e5e8; --bg:#f4f5f7; --card:#fff;
-  --blue:#2563eb; --green:#15803d; --red:#b91c1c; --chip:#eef0f3;
-}
-@media (prefers-color-scheme:dark){
-  :root{--ink:#e8e9ec; --muted:#9aa1ad; --line:#2d3340; --bg:#12151b; --card:#1a1e27; --chip:#262b36; --blue:#7aa2ff; --green:#4ade80; --red:#f87171}
-}
-*{box-sizing:border-box}
-body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-a{color:inherit}
-header{background:var(--yellow);color:#1b2a49;border-bottom:2px solid #e6d200}
-.bar{max-width:1200px;margin:0 auto;padding:10px 16px;display:flex;gap:16px;align-items:center}
-.logo{font-weight:800;font-size:22px;letter-spacing:-.5px;text-decoration:none;white-space:nowrap}
-.logo span{background:var(--navy);color:var(--yellow);padding:0 6px;border-radius:4px;margin-left:2px}
-.search{flex:1;display:flex}
-.search input{flex:1;min-width:0;padding:10px 12px;border:2px solid var(--navy);border-right:0;border-radius:6px 0 0 6px;font-size:15px;background:#fff;color:#111}
-.search button{padding:0 18px;border:2px solid var(--navy);background:var(--navy);color:#fff;font-weight:700;border-radius:0 6px 6px 0;cursor:pointer}
-.crumbs{max-width:1200px;margin:0 auto;padding:10px 16px 0;color:var(--muted);font-size:13px}
-.layout{max-width:1200px;margin:0 auto;padding:10px 16px 40px;display:grid;grid-template-columns:250px 1fr;gap:16px}
-aside{background:var(--card);border:1px solid var(--line);border-radius:8px;align-self:start;overflow:hidden}
-aside h4{margin:0;padding:10px 14px;background:var(--navy);color:#fff;font-size:13px;letter-spacing:.3px;display:flex;justify-content:space-between}
-aside h4 button{background:none;border:0;color:var(--yellow);cursor:pointer;font-size:12px}
-.sec{padding:12px 14px;border-bottom:1px solid var(--line)}
-.sec:last-child{border-bottom:0}
-.sec>b{display:block;margin-bottom:8px;font-size:13px}
-.segs{display:flex;flex-wrap:wrap;gap:6px}
-.seg{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:6px;padding:5px 10px;cursor:pointer;font-size:13px}
-.seg[aria-pressed=true]{background:var(--navy);color:var(--yellow);border-color:var(--navy);font-weight:700}
-.seg small{opacity:.7;margin-left:3px}
-.list{max-height:220px;overflow:auto;display:flex;flex-direction:column;gap:2px;margin-top:6px}
-.list label{display:flex;gap:8px;align-items:center;padding:3px 0;cursor:pointer}
-.list label span{margin-left:auto;color:var(--muted);font-size:12px}
-.sec input[type=search],.range input{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
-.range{display:flex;gap:6px;align-items:center}
-.toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
-.toolbar select{padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
-.count{font-weight:700}
-.filterbtn{display:none;padding:8px 12px;border:1px solid var(--navy);border-radius:6px;background:var(--card);color:var(--ink);font-weight:600}
-.notice{border:1px solid #e6d200;background:#fff9c2;color:#4a4200;border-radius:8px;padding:9px 12px;margin-bottom:10px;font-size:13px}
-@media (prefers-color-scheme:dark){.notice{background:#3a3500;color:#fff3a0;border-color:#6b6200}}
-.table{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.row{display:grid;grid-template-columns:64px 1fr 70px 110px 150px 110px;gap:12px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);text-decoration:none}
-.row:last-child{border-bottom:0}
-.row.head{background:var(--chip);font-weight:700;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.3px;padding:8px 14px}
-.row.head button{all:unset;cursor:pointer}
-a.row:hover{background:var(--chip)}
-.thumb{width:64px;height:48px;border-radius:6px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px}
-.t1{font-weight:700;color:var(--blue)}
-.t2{color:var(--muted);font-size:13px}
-.pill{display:inline-block;min-width:26px;text-align:center;padding:1px 8px;border-radius:99px;background:var(--navy);color:var(--yellow);font-weight:700;font-size:12px}
-.pill.unk{background:var(--chip);color:var(--muted)}
-.price{font-weight:800;font-size:16px;color:var(--red);white-space:nowrap;text-align:right}
-.chg{display:block;font-size:12px;font-weight:600;text-align:right}
-.chg.down{color:var(--green)} .chg.up{color:var(--red)}
-.age{color:var(--muted);font-size:12px;text-align:right}
-.empty{padding:40px;text-align:center;color:var(--muted)}
-.pager{display:flex;gap:6px;justify-content:center;margin-top:14px;flex-wrap:wrap}
-.pager button{min-width:34px;padding:6px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;cursor:pointer}
-.pager button[aria-current=true]{background:var(--navy);color:var(--yellow);border-color:var(--navy)}
-footer{max-width:1200px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:12px}
-@media (max-width:860px){
-  .layout{grid-template-columns:1fr}
-  aside{display:none} aside.open{display:block}
-  .filterbtn{display:inline-block}
-  .row{grid-template-columns:56px 1fr auto;gap:10px}
-  .row .c-seg,.row .c-fuel,.row .age,.row.head .hide-m{display:none}
-  .thumb{width:56px;height:42px}
-  .logo{font-size:18px}
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OtoFiyat Pro — Segment Bazlı Fiyat Takibi ve Karşılaştırma</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182032;
+      --surface-3: #1e283e;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.15);
+      --accent: #38bdf8;
+      --accent-2: #6366f1;
+      --success: #22c55e;
+      --danger: #f43f5e;
+      --warning: #f59e0b;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.08), transparent 40%),
+                  radial-gradient(circle at top left, rgba(99, 102, 241, 0.08), transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      padding-bottom: 110px;
+    }
+
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: linear-gradient(135deg, rgba(18, 24, 38, 0.95), rgba(24, 32, 50, 0.95));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .brand-title h1 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .badge-pro {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: #fff;
+    }
+
+    .brand-title p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    .header-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .stat-pill {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .stat-pill strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    /* Quick Segment & Price Scale Bar */
+    .segment-showcase {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .segment-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .segment-top h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .segment-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .seg-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .seg-btn:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      background: var(--surface-3);
+    }
+
+    .seg-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(99, 102, 241, 0.22));
+      border-color: var(--accent);
+      color: #fff;
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35);
+    }
+
+    /* Filters Grid */
+    .filters-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 11px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      border-color: var(--accent);
+    }
+
+    .price-scale-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .price-scale-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.86rem;
+    }
+
+    .price-inputs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      align-items: end;
+    }
+
+    .preset-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .chip-btn {
+      background: var(--surface-3);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    .chip-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.84rem;
+    }
+
+    .btn-ghost:hover {
+      color: var(--text);
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      border: none;
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+
+    /* Cars Grid */
+    .cars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 18px;
+    }
+
+    .car-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+
+    .car-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.38);
+    }
+
+    .car-visual {
+      position: relative;
+      height: 158px;
+      background: linear-gradient(145deg, #151e32, #0d1320);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      overflow: hidden;
+    }
+
+    .car-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+
+    .seg-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(11, 15, 23, 0.85);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .change-tag {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.16);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+
+    .change-tag.up {
+      background: rgba(244, 63, 94, 0.16);
+      color: #fb7185;
+      border-color: rgba(244, 63, 94, 0.35);
+    }
+
+    .car-body {
+      padding: 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .car-brand {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .car-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .car-version {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .specs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .spec-pill {
+      font-size: 0.75rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      padding: 3px 9px;
+      border-radius: 8px;
+    }
+
+    .price-block {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .current-price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .old-price {
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+
+    .card-actions {
+      padding: 0 16px 16px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    .btn-list-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      background: var(--surface-2);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      padding: 9px 12px;
+      border-radius: 11px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .btn-list-link:hover {
+      background: rgba(56, 189, 248, 0.14);
+      color: #fff;
+    }
+
+    .btn-compare {
+      background: var(--surface-3);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 9px 12px;
+      border-radius: 11px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-compare.selected {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      border-color: transparent;
+      color: #fff;
+    }
+
+    /* Sticky Compare Bar */
+    .compare-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 12px 20px;
+      z-index: 40;
+      display: none;
+      box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .compare-bar.visible {
+      display: block;
+    }
+
+    .compare-bar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .selected-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .sel-chip {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sel-chip button {
+      background: none;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(6px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      max-width: 1120px;
+      width: 100%;
+      max-height: 90vh;
+      overflow: auto;
+      padding: 24px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .compare-table-wrap {
+      overflow-x: auto;
+    }
+
+    table.cmp-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+    }
+
+    table.cmp-table th,
+    table.cmp-table td {
+      border: 1px solid var(--border);
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 0.88rem;
+    }
+
+    table.cmp-table th {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .cmp-car-thumb {
+      width: 140px;
+      height: 82px;
+      object-fit: contain;
+      background: #0d1320;
+      border-radius: 8px;
+      padding: 4px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .diff-tag {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 18px;
+      color: var(--muted);
+    }
+  </style>
 </head>
 <body>
-<header><div class="bar">
-  <a class="logo" href="./">Sıfır<span>Fiyat</span></a>
-  <form class="search" id="searchForm"><input id="q" type="search" placeholder="Marka veya model ara (örn. Clio, Egea, Togg)" autocomplete="off"><button type="submit">Ara</button></form>
-</div></header>
-<div class="crumbs">Vasıta › Otomobil › <b>Sıfır Araç Fiyatları</b></div>
+  <div class="container">
+    <header>
+      <div class="brand-title">
+        <h1>OtoFiyat <span class="badge-pro">Pro Segment & Karşılaştırma</span></h1>
+        <p>Segment bazlı filtreleme, fiyat skalası, araç görselleri, C segmenti fiyat karşılaştırma ve doğrudan resmi fiyat listesi bağlantıları</p>
+      </div>
+      <div class="header-meta">
+        <div class="stat-pill">Toplam Kayıt: <strong id="totalCountStat">0</strong></div>
+        <div class="stat-pill">Listelenen: <strong id="filteredCountStat">0</strong></div>
+        <div class="stat-pill">C Segmenti: <strong id="cSegCountStat">0</strong></div>
+        <div class="stat-pill">Güncelleme: <strong id="updatedAtStat">-</strong></div>
+      </div>
+    </header>
 
-<div class="layout">
-  <aside id="filters">
-    <h4>FİLTRELER <button id="reset" type="button">Temizle</button></h4>
-    <div class="sec"><b>Segment</b><div class="segs" id="segs"></div></div>
-    <div class="sec"><b>Marka</b>
-      <input type="search" id="brandSearch" placeholder="Marka ara">
-      <div class="list" id="brands"></div></div>
-    <div class="sec"><b>Yakıt</b><div class="list" id="fuels"></div></div>
-    <div class="sec"><b>Fiyat (TL)</b>
-      <div class="range"><input id="min" inputmode="numeric" placeholder="En az"><span>–</span><input id="max" inputmode="numeric" placeholder="En çok"></div></div>
-  </aside>
+    <section class="segment-showcase">
+      <div class="segment-top">
+        <h2>Segment Seçimi (C Segmenti Ayrı Sıralama & Karşılaştırma)</h2>
+        <button class="btn-primary" id="openCSegCompareBtn" type="button">C Segmenti Fiyat Karşılaştırmasını Aç</button>
+      </div>
+      <div class="segment-tabs" id="segmentTabs">
+        <button class="seg-btn active" data-segment="ALL" type="button">Tüm Segmentler</button>
+        <button class="seg-btn" data-segment="C" type="button">C Segmenti (Öne Çıkan)</button>
+        <button class="seg-btn" data-segment="B" type="button">B Segmenti</button>
+        <button class="seg-btn" data-segment="D" type="button">D Segmenti</button>
+        <button class="seg-btn" data-segment="E" type="button">E Segmenti</button>
+        <button class="seg-btn" data-segment="A" type="button">A Segmenti</button>
+        <button class="seg-btn" data-segment="F" type="button">F Segmenti</button>
+      </div>
+    </section>
 
-  <main>
-    <div id="notices"></div>
-    <div class="toolbar">
-      <div><button class="filterbtn" id="toggleFilters" type="button">Filtrele</button> <span class="count" id="count"></span></div>
-      <label>Sırala: <select id="sort">
-        <option value="price-asc">Fiyat (düşükten yükseğe)</option>
-        <option value="price-desc">Fiyat (yüksekten düşüğe)</option>
-        <option value="brand">Marka / Model (A-Z)</option>
-        <option value="drop">Son fiyat değişikliği</option>
-      </select></label>
+    <section class="filters-card">
+      <div class="filters-grid">
+        <div class="field">
+          <label for="searchInput">Marka / Model / Versiyon Ara</label>
+          <input id="searchInput" type="text" placeholder="Örn: Egea, Audi A3, Corolla, Tiguan..." />
+        </div>
+        <div class="field">
+          <label for="brandSelect">Marka</label>
+          <select id="brandSelect">
+            <option value="ALL">Tüm Markalar</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fuelSelect">Yakıt Tipi</label>
+          <select id="fuelSelect">
+            <option value="ALL">Tüm Yakıtlar</option>
+            <option value="Benzin">Benzin</option>
+            <option value="Hibrit">Hibrit</option>
+            <option value="Elektrik">Elektrik</option>
+            <option value="Dizel">Dizel</option>
+            <option value="Plug-in Hibrit">Plug-in Hibrit</option>
+            <option value="LPG">LPG</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="gearboxSelect">Vites</label>
+          <select id="gearboxSelect">
+            <option value="ALL">Tüm Vitesler</option>
+            <option value="Otomatik">Otomatik</option>
+            <option value="Manuel">Manuel</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sortSelect">Sıralama</label>
+          <select id="sortSelect">
+            <option value="price_asc">Fiyat: Düşükten Yükseğe</option>
+            <option value="price_desc">Fiyat: Yüksekten Düşüğe</option>
+            <option value="brand_asc">Marka & Model (A → Z)</option>
+            <option value="change_desc">Fiyat Değişimi Önce</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="price-scale-box">
+        <div class="price-scale-header">
+          <span><strong>Fiyat Skalası (TL)</strong> — Alt ve üst limit girerek bütçene uygun araçları filtrele</span>
+          <span id="priceScaleSummary" style="color: var(--accent); font-weight: 700;">Tümü</span>
+        </div>
+        <div class="price-inputs">
+          <div class="field">
+            <label for="minPriceInput">Minimum Fiyat (TL)</label>
+            <input id="minPriceInput" type="number" step="50000" placeholder="Örn: 1400000" />
+          </div>
+          <div class="field">
+            <label for="maxPriceInput">Maksimum Fiyat (TL)</label>
+            <input id="maxPriceInput" type="number" step="50000" placeholder="Örn: 3500000" />
+          </div>
+          <div class="field">
+            <label for="priceRangeSlider">Üst Fiyat Kaydırıcısı (TL)</label>
+            <input id="priceRangeSlider" type="range" min="500000" max="17000000" step="50000" value="17000000" />
+          </div>
+        </div>
+        <div class="preset-chips">
+          <button class="chip-btn" type="button" data-min="1300000" data-max="2200000">1.3M – 2.2M TL</button>
+          <button class="chip-btn" type="button" data-min="2200000" data-max="3200000">2.2M – 3.2M TL</button>
+          <button class="chip-btn" type="button" data-min="3200000" data-max="4500000">3.2M – 4.5M TL</button>
+          <button class="chip-btn" type="button" data-min="4500000" data-max="17000000">4.5M TL Üzeri</button>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <button class="btn-ghost" id="resetFiltersBtn" type="button">Filtreleri Sıfırla</button>
+        <div style="font-size: 0.84rem; color: var(--muted);">
+          İpucu: Kartlardaki <strong>+ Karşılaştır</strong> butonuna basarak dilediğin araçları (özellikle C segmenti) yan yana kıyaslayabilirsin.
+        </div>
+      </div>
+    </section>
+
+    <main class="cars-grid" id="carsGrid"></main>
+  </div>
+
+  <!-- Bottom Sticky Compare Bar -->
+  <div class="compare-bar" id="compareBar">
+    <div class="compare-bar-inner">
+      <div class="selected-chips" id="selectedChips"></div>
+      <div style="display: flex; gap: 10px; align-items: center;">
+        <button class="btn-ghost" id="clearCompareBtn" type="button">Seçimi Temizle</button>
+        <button class="btn-primary" id="openCompareModalBtn" type="button">Seçilenleri Karşılaştır (<span id="selectedCountBadge">0</span>)</button>
+      </div>
     </div>
-    <div class="table" id="table"></div>
-    <div class="pager" id="pager"></div>
-  </main>
-</div>
-<footer id="foot"></footer>
+  </div>
 
-<script>
-(function(){
-"use strict";
-const PAGE = 25, SEGS = ["A","B","C","D","E","F"];
-const $ = id => document.getElementById(id);
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const tr = s => String(s).toLocaleLowerCase("tr-TR");
-const fmt = n => n.toLocaleString("tr-TR") + " TL";
-const COLORS = ["#2563eb","#0f766e","#b45309","#7c3aed","#be123c","#0369a1","#4d7c0f","#a21caf","#c2410c","#334155"];
-const colorOf = s => COLORS[[...s].reduce((a,c)=>a+c.charCodeAt(0),0) % COLORS.length];
+  <!-- Comparison Modal -->
+  <div class="modal-backdrop" id="compareModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <h2 id="modalTitle" style="font-size: 1.25rem; font-weight: 800;">Araç Fiyat Karşılaştırması</h2>
+          <p id="modalSubtitle" style="font-size: 0.85rem; color: var(--muted);"></p>
+        </div>
+        <button class="btn-ghost" id="closeModalBtn" type="button">Kapat ✕</button>
+      </div>
+      <div class="compare-table-wrap" id="compareTableContainer"></div>
+    </div>
+  </div>
 
-let DATA = {items:[],brands:{}}, S = {q:"",seg:new Set(),brand:new Set(),fuel:new Set(),min:"",max:"",sort:"price-asc",page:1};
+  <script>
+    const state = {
+      items: [],
+      segment: "ALL",
+      brand: "ALL",
+      fuel: "ALL",
+      gearbox: "ALL",
+      sort: "price_asc",
+      search: "",
+      minPrice: null,
+      maxPrice: null,
+      selectedIds: new Set()
+    };
 
-function readHash(){
-  const p = new URLSearchParams(location.hash.slice(1));
-  S.q = p.get("q")||""; S.min = p.get("min")||""; S.max = p.get("max")||"";
-  S.sort = p.get("sort")||"price-asc"; S.page = Math.max(1, +p.get("page")||1);
-  for (const k of ["seg","brand","fuel"]) S[k] = new Set((p.get(k)||"").split(",").filter(Boolean));
-}
-function writeHash(){
-  const p = new URLSearchParams();
-  if (S.q) p.set("q",S.q); if (S.min) p.set("min",S.min); if (S.max) p.set("max",S.max);
-  if (S.sort!=="price-asc") p.set("sort",S.sort); if (S.page>1) p.set("page",S.page);
-  for (const k of ["seg","brand","fuel"]) if (S[k].size) p.set(k,[...S[k]].join(","));
-  history.replaceState(null,"", p.toString() ? "#"+p : location.pathname+location.search);
-}
-const num = v => { const n = parseInt(String(v).replace(/\D/g,""),10); return isNaN(n) ? null : n; };
+    const fmtTL = (n) => new Intl.NumberFormat("tr-TR", {
+      style: "currency",
+      currency: "TRY",
+      maximumFractionDigits: 0
+    }).format(Number(n || 0));
 
-// "çıplak" filtre: bir boyutu hariç tutarak sayım yapmak için
-function matches(it, skip){
-  if (skip!=="seg" && S.seg.size && !S.seg.has(it.segment||"?")) return false;
-  if (skip!=="brand" && S.brand.size && !S.brand.has(it.brand)) return false;
-  if (skip!=="fuel" && S.fuel.size && !S.fuel.has(it.fuel||"Belirsiz")) return false;
-  const lo = num(S.min), hi = num(S.max);
-  if (lo!==null && it.price<lo) return false;
-  if (hi!==null && it.price>hi) return false;
-  if (S.q){ const hay = tr(`${it.brand} ${it.model} ${it.version}`); if (!S.q.split(/\s+/).every(w => hay.includes(tr(w)))) return false; }
-  return true;
-}
-function counts(key, get, skip){
-  const m = new Map();
-  for (const it of DATA.items) if (matches(it, skip)) { const v = get(it); m.set(v,(m.get(v)||0)+1); }
-  return m;
-}
+    function getOfficialPriceListUrl(item) {
+      const b = (item.brand || "").toLowerCase();
+      const m = (item.model || "").toLowerCase();
+      if (item.url && item.url.includes("/fiyat-listesi")) return item.url;
+      if (b === "fiat" && m.includes("egea sedan")) return "https://www.fiat.com.tr/otomobiller/egea-sedan/fiyat-listesi";
+      if (b === "fiat" && m.includes("egea cross")) return "https://www.fiat.com.tr/otomobiller/egea-cross/fiyat-listesi";
+      if (b === "toyota") return "https://turkiye.toyota.com.tr/middle/fiyat-listesi/";
+      if (b === "kia") return "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html";
+      if (b === "renault") return "https://www.renault.com.tr/fiyat-listeleri.html";
+      if (b === "volkswagen") return "https://www.vw.com.tr/tr/fiyat-listesi.html";
+      if (b === "hyundai") return "https://www.hyundai.com/tr/tr/arac-secimi/fiyat-listesi";
+      if (b === "audi") return "https://www.audi.com.tr/tr/web/tr/modeller/fiyat-listesi.html";
+      if (b === "bmw") return "https://www.bmw.com.tr/tr/topics/discover-bmw/fiyat-listesi.html";
+      if (b === "mercedes-benz") return "https://www.mercedes-benz.com.tr/passengercars/buy/price-list.html";
+      return item.url || `https://www.google.com/search?q=${encodeURIComponent(item.brand + " " + item.model + " fiyat listesi")}`;
+    }
 
-function renderFilters(){
-  const sc = counts("seg", i=>i.segment||"?", "seg");
-  $("segs").innerHTML = [...SEGS,"?"].map(s => {
-    const n = sc.get(s)||0; if (s==="?" && !n) return "";
-    return `<button type="button" class="seg" data-seg="${s}" aria-pressed="${S.seg.has(s)}">${s==="?"?"Belirsiz":s+" segmenti"}<small>${n}</small></button>`;
-  }).join("");
+    function getCarImageSvgDataUrl(item) {
+      const palettes = {
+        "Audi": ["#1e293b", "#e11d48"],
+        "BMW": ["#0f172a", "#38bdf8"],
+        "Mercedes-Benz": ["#111827", "#cbd5e1"],
+        "Volkswagen": ["#0f172a", "#60a5fa"],
+        "Fiat": ["#1e1b4b", "#f97316"],
+        "Toyota": ["#172554", "#ef4444"],
+        "Renault": ["#18181b", "#facc15"],
+        "Hyundai": ["#0c4a6e", "#38bdf8"],
+        "Kia": ["#18181b", "#f87171"],
+        "Škoda": ["#064e3b", "#34d399"],
+        "Peugeot": ["#1e1b4b", "#818cf8"],
+        "Togg": ["#0f172a", "#2dd4bf"],
+        "BYD": ["#172554", "#38bdf8"],
+        "Chery": ["#1f2937", "#fbbf24"],
+        "Tesla": ["#18181b", "#f43f5e"],
+        "Volvo": ["#0f172a", "#93c5fd"]
+      };
+      const [c1, c2] = palettes[item.brand] || ["#1e293b", "#38bdf8"];
+      const safeBrand = String(item.brand || "").replace(/[<>&"]/g, "");
+      const safeModel = String(item.model || "").replace(/[<>&"]/g, "");
+      const safeSeg = String(item.segment || "").replace(/[<>&"]/g, "");
 
-  const bc = counts("brand", i=>i.brand, "brand");
-  const bq = tr($("brandSearch").value);
-  const brands = [...new Set(DATA.items.map(i=>i.brand))].sort((a,b)=>a.localeCompare(b,"tr")).filter(b=>!bq||tr(b).includes(bq));
-  $("brands").innerHTML = brands.map(b => `<label><input type="checkbox" data-brand="${esc(b)}" ${S.brand.has(b)?"checked":""}> ${esc(b)}<span>${bc.get(b)||0}</span></label>`).join("");
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${c1}"/>
+              <stop offset="100%" stop-color="#090d16"/>
+            </linearGradient>
+          </defs>
+          <rect width="480" height="240" rx="16" fill="url(#g)"/>
+          <ellipse cx="240" cy="186" rx="145" ry="14" fill="rgba(0,0,0,0.45)"/>
+          <!-- Stylized Car Silhouette -->
+          <path d="M108 158 L124 128 C132 114 148 106 166 104 L216 78 C228 72 242 70 256 70 L306 72 C320 73 332 80 342 90 L376 118 L392 126 C400 130 404 138 404 148 L404 162 L378 162 C375 142 358 128 338 128 C318 128 301 142 298 162 L192 162 C189 142 172 128 152 128 C132 128 115 142 112 162 Z"
+                fill="${c2}" fill-opacity="0.22" stroke="${c2}" stroke-width="3"/>
+          <path d="M174 104 L218 82 C228 77 240 75 252 75 L298 77 L298 106 L174 106 Z"
+                fill="${c2}" fill-opacity="0.32"/>
+          <circle cx="152" cy="162" r="25" fill="#0b0f17" stroke="${c2}" stroke-width="4"/>
+          <circle cx="152" cy="162" r="10" fill="${c2}"/>
+          <circle cx="338" cy="162" r="25" fill="#0b0f17" stroke="${c2}" stroke-width="4"/>
+          <circle cx="338" cy="162" r="10" fill="${c2}"/>
+          <text x="24" y="34" fill="#f8fafc" font-family="Arial, sans-serif" font-size="18" font-weight="bold">${safeBrand} ${safeModel}</text>
+          <text x="456" y="34" text-anchor="end" fill="${c2}" font-family="Arial, sans-serif" font-size="14" font-weight="bold">${safeSeg} Segment</text>
+        </svg>
+      `.trim();
 
-  const fc = counts("fuel", i=>i.fuel||"Belirsiz", "fuel");
-  const fuels = [...new Set(DATA.items.map(i=>i.fuel||"Belirsiz"))].sort();
-  $("fuels").innerHTML = fuels.map(f => `<label><input type="checkbox" data-fuel="${esc(f)}" ${S.fuel.has(f)?"checked":""}> ${esc(f)}<span>${fc.get(f)||0}</span></label>`).join("");
-}
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
 
-function ago(iso){
-  if (!iso) return "";
-  const m = Math.max(0, Math.round((Date.now()-new Date(iso))/60000));
-  if (m<2) return "az önce"; if (m<60) return m+" dk önce";
-  const h = Math.round(m/60); if (h<24) return h+" saat önce";
-  return Math.round(h/24)+" gün önce";
-}
+    function getFilteredItems() {
+      const q = state.search.trim().toLowerCase();
+      let list = state.items.filter((it) => {
+        if (state.segment !== "ALL" && it.segment !== state.segment) return false;
+        if (state.brand !== "ALL" && it.brand !== state.brand) return false;
+        if (state.fuel !== "ALL" && it.fuel !== state.fuel) return false;
+        if (state.gearbox !== "ALL" && it.gearbox !== state.gearbox) return false;
+        if (state.minPrice !== null && !Number.isNaN(state.minPrice) && it.price < state.minPrice) return false;
+        if (state.maxPrice !== null && !Number.isNaN(state.maxPrice) && it.price > state.maxPrice) return false;
+        if (q) {
+          const hay = `${it.brand} ${it.model} ${it.version} ${it.fuel} ${it.gearbox} ${it.segment}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
 
-function sorted(list){
-  const a = [...list];
-  const by = {
-    "price-asc": (x,y)=>x.price-y.price,
-    "price-desc": (x,y)=>y.price-x.price,
-    "brand": (x,y)=>x.brand.localeCompare(y.brand,"tr")||x.model.localeCompare(y.model,"tr")||x.price-y.price,
-    "drop": (x,y)=>(y.changedAt||"").localeCompare(x.changedAt||"")
-  };
-  return a.sort(by[S.sort]||by["price-asc"]);
-}
+      if (state.sort === "price_asc") {
+        list.sort((a, b) => a.price - b.price);
+      } else if (state.sort === "price_desc") {
+        list.sort((a, b) => b.price - a.price);
+      } else if (state.sort === "brand_asc") {
+        list.sort((a, b) => `${a.brand} ${a.model}`.localeCompare(`${b.brand} ${b.model}`, "tr") || a.price - b.price);
+      } else if (state.sort === "change_desc") {
+        list.sort((a, b) => {
+          const diffA = a.prevPrice ? Math.abs(a.price - a.prevPrice) : 0;
+          const diffB = b.prevPrice ? Math.abs(b.price - b.prevPrice) : 0;
+          return diffB - diffA || a.price - b.price;
+        });
+      }
 
-function renderList(){
-  const all = sorted(DATA.items.filter(i=>matches(i)));
-  const pages = Math.max(1, Math.ceil(all.length/PAGE));
-  if (S.page>pages) S.page = pages;
-  const slice = all.slice((S.page-1)*PAGE, S.page*PAGE);
-  $("count").textContent = `${all.length.toLocaleString("tr-TR")} ilan`;
-  $("sort").value = S.sort;
+      return list;
+    }
 
-  const head = `<div class="row head"><span></span><span>Marka / Model</span><span class="hide-m">Segment</span><span class="hide-m">Yakıt</span><span style="text-align:right"><button type="button" id="hPrice">Fiyat ${S.sort==="price-asc"?"▲":S.sort==="price-desc"?"▼":""}</button></span><span class="hide-m" style="text-align:right">Güncelleme</span></div>`;
-  if (!slice.length){ $("table").innerHTML = head + `<div class="empty">Filtrelerinize uyan ilan bulunamadı.</div>`; $("pager").innerHTML=""; return; }
-  $("table").innerHTML = head + slice.map(it => {
-    const d = it.prevPrice ? it.price-it.prevPrice : 0;
-    const chg = d ? `<span class="chg ${d<0?"down":"up"}">${d<0?"▼":"▲"} ${fmt(Math.abs(d))}</span>` : "";
-    const href = /^https?:\/\//.test(it.url||"") ? esc(it.url) : "#";
-    const bAge = it.updatedAt || it.seenAt || DATA.brands[it.brand]?.updatedAt;
-    return `<a class="row" href="${href}" target="_blank" rel="noopener nofollow">
-      <div class="thumb" style="background:${colorOf(it.brand)}">${esc(it.brand[0])}</div>
-      <div><div class="t1">${esc(it.brand)} ${esc(it.model)}</div><div class="t2">${esc(it.version)}${it.gearbox?` · ${esc(it.gearbox)}`:""}</div></div>
-      <div class="c-seg"><span class="pill ${it.segment?"":"unk"}">${esc(it.segment||"?")}</span></div>
-      <div class="c-fuel">${esc(it.fuel||"–")}</div>
-      <div><div class="price">${fmt(it.price)}</div>${chg}</div>
-      <div class="age">${esc(ago(bAge))}</div></a>`;
-  }).join("");
+    function renderStats(filtered) {
+      document.getElementById("totalCountStat").textContent = state.items.length;
+      document.getElementById("filteredCountStat").textContent = filtered.length;
+      document.getElementById("cSegCountStat").textContent = state.items.filter((x) => x.segment === "C").length;
 
-  const btn = (p,l=p)=>`<button type="button" data-page="${p}" ${p===S.page?'aria-current="true"':""}>${l}</button>`;
-  let h = ""; if (pages>1){
-    if (S.page>1) h += btn(S.page-1,"‹");
-    for (let p=1;p<=pages;p++) if (p===1||p===pages||Math.abs(p-S.page)<=2) h += btn(p); else if (Math.abs(p-S.page)===3) h += "<span>…</span>";
-    if (S.page<pages) h += btn(S.page+1,"›");
-  }
-  $("pager").innerHTML = h;
-}
+      const minTxt = state.minPrice ? fmtTL(state.minPrice) : "0 TL";
+      const maxTxt = state.maxPrice ? fmtTL(state.maxPrice) : "Üst Limit Yok";
+      document.getElementById("priceScaleSummary").textContent = `${minTxt} — ${maxTxt}`;
+    }
 
-function renderNotices(){
-  const n = [];
-  if (DATA.demo) n.push("Bu sayfada şu an <b>örnek veri</b> var. Yönetim sayfasından kendi fiyatlarınızı kaydedince bu uyarı kalkar.");
-  const bad = Object.entries(DATA.brands||{}).filter(([,v])=>v.status!=="ok").map(([k])=>k);
-  if (bad.length && !DATA.demo) n.push(`Şu markaların fiyatı son denemede güncellenemedi, eski değerler gösteriliyor: <b>${bad.map(esc).join(", ")}</b>.`);
-  
-  $("notices").innerHTML = n.map(t=>`<div class="notice">${t}</div>`).join("");
-  $("foot").innerHTML = `Son güncelleme: ${DATA.updatedAt? esc(new Date(DATA.updatedAt).toLocaleString("tr-TR")) + " (" + esc(ago(DATA.updatedAt)) + ")" : "–"} · Fiyatlar üreticilerin kendi sitelerindeki liste fiyatlarıdır; kampanya, vergi ve bayi farkları nedeniyle gerçek satış fiyatı değişebilir. Kesin fiyat için üreticiye/bayiye danışın.`;
-}
+    function renderGrid() {
+      const filtered = getFilteredItems();
+      renderStats(filtered);
+      const grid = document.getElementById("carsGrid");
 
-function renderAll(){ writeHash(); renderFilters(); renderList(); }
-function setFilter(key, val, on){ on ? S[key].add(val) : S[key].delete(val); S.page = 1; renderAll(); }
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state">Seçilen segment ve fiyat skalasına uygun araç bulunamadı. Filtreleri sıfırlamayı deneyebilirsin.</div>`;
+        return;
+      }
 
-document.addEventListener("click", e => {
-  const t = e.target.closest("[data-seg],[data-page],#hPrice,#reset,#toggleFilters"); if (!t) return;
-  if (t.dataset.seg) setFilter("seg", t.dataset.seg, !S.seg.has(t.dataset.seg));
-  else if (t.dataset.page){ S.page = +t.dataset.page; renderAll(); scrollTo({top:0,behavior:"smooth"}); }
-  else if (t.id==="hPrice"){ S.sort = S.sort==="price-asc" ? "price-desc" : "price-asc"; renderAll(); }
-  else if (t.id==="reset"){ S = {...S,q:"",seg:new Set(),brand:new Set(),fuel:new Set(),min:"",max:"",page:1}; $("q").value=""; $("min").value=""; $("max").value=""; renderAll(); }
-  else if (t.id==="toggleFilters") $("filters").classList.toggle("open");
-});
-document.addEventListener("change", e => {
-  const t = e.target;
-  if (t.dataset?.brand) setFilter("brand", t.dataset.brand, t.checked);
-  else if (t.dataset?.fuel) setFilter("fuel", t.dataset.fuel, t.checked);
-  else if (t.id==="sort"){ S.sort = t.value; S.page = 1; renderAll(); }
-});
-$("searchForm").addEventListener("submit", e => { e.preventDefault(); S.q = $("q").value.trim(); S.page = 1; renderAll(); });
-$("q").addEventListener("input", () => { S.q = $("q").value.trim(); S.page = 1; renderAll(); });
-$("brandSearch").addEventListener("input", renderFilters);
-for (const id of ["min","max"]) $(id).addEventListener("input", e => {
-  const n = num(e.target.value); e.target.value = n===null ? "" : n.toLocaleString("tr-TR");
-  S[id] = n===null ? "" : String(n); S.page = 1; renderAll();
-});
+      grid.innerHTML = filtered.map((it) => {
+        const isSel = state.selectedIds.has(it.id);
+        const officialUrl = getOfficialPriceListUrl(it);
+        const imgSrc = it.image || getCarImageSvgDataUrl(it);
 
-readHash();
-$("q").value = S.q;
-if (S.min) $("min").value = (+S.min).toLocaleString("tr-TR");
-if (S.max) $("max").value = (+S.max).toLocaleString("tr-TR");
-fetch("data/prices.json?t=" + Math.floor(Date.now()/60000))
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { DATA = d; renderNotices(); renderAll(); })
-  .catch(() => { $("table").innerHTML = `<div class="empty">Fiyat verisi yüklenemedi (data/prices.json). Sayfayı bir web sunucusu üzerinden açtığınızdan emin olun.</div>`; });
-})();
-</script>
+        let changeBadge = "";
+        if (it.prevPrice && Number(it.prevPrice) !== Number(it.price)) {
+          const delta = Number(it.price) - Number(it.prevPrice);
+          const pct = ((delta / Number(it.prevPrice)) * 100).toFixed(1);
+          if (delta < 0) {
+            changeBadge = `<span class="change-tag">${pct}% İndirim</span>`;
+          } else {
+            changeBadge = `<span class="change-tag up">+${pct}% Artış</span>`;
+          }
+        }
+
+        return `
+          <article class="car-card">
+            <div class="car-visual">
+              <span class="seg-tag">${it.segment} Segmenti</span>
+              ${changeBadge}
+              <img src="${imgSrc}" alt="${it.brand} ${it.model}" loading="lazy" />
+            </div>
+            <div class="car-body">
+              <div class="car-brand">${it.brand}</div>
+              <div class="car-title">${it.model}</div>
+              <div class="car-version">${it.version}</div>
+              <div class="specs-row">
+                <span class="spec-pill">${it.fuel}</span>
+                <span class="spec-pill">${it.gearbox}</span>
+                <span class="spec-pill">${it.segment} Sınıfı</span>
+              </div>
+              <div class="price-block">
+                <div class="current-price">${fmtTL(it.price)}</div>
+                ${it.prevPrice && Number(it.prevPrice) !== Number(it.price) ? `<div class="old-price">${fmtTL(it.prevPrice)}</div>` : ""}
+              </div>
+            </div>
+            <div class="card-actions">
+              <a class="btn-list-link" href="${officialUrl}" target="_blank" rel="noopener noreferrer">
+                Fiyat Listesine Git ↗
+              </a>
+              <button class="btn-compare ${isSel ? "selected" : ""}" type="button" onclick="toggleSelect('${it.id}')">
+                ${isSel ? "Seçildi ✓" : "+ Karşılaştır"}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function toggleSelect(id) {
+      if (state.selectedIds.has(id)) {
+        state.selectedIds.delete(id);
+      } else {
+        if (state.selectedIds.size >= 5) {
+          alert("En fazla 5 aracı aynı anda karşılaştırabilirsin.");
+          return;
+        }
+        state.selectedIds.add(id);
+      }
+      renderCompareBar();
+      renderGrid();
+    }
+
+    function renderCompareBar() {
+      const bar = document.getElementById("compareBar");
+      const chips = document.getElementById("selectedChips");
+      const badge = document.getElementById("selectedCountBadge");
+      const selItems = state.items.filter((x) => state.selectedIds.has(x.id));
+
+      badge.textContent = selItems.length;
+      if (!selItems.length) {
+        bar.classList.remove("visible");
+        return;
+      }
+
+      bar.classList.add("visible");
+      chips.innerHTML = selItems.map((it) => `
+        <span class="sel-chip">
+          <strong>${it.brand} ${it.model}</strong> (${fmtTL(it.price)})
+          <button type="button" onclick="toggleSelect('${it.id}')" title="Kaldır">✕</button>
+        </span>
+      `).join("");
+    }
+
+    function openComparisonModal(itemsToCompare, titleText, subtitleText) {
+      if (!itemsToCompare.length) {
+        alert("Karşılaştırmak için en az 1 araç seçmelisin.");
+        return;
+      }
+      const minP = Math.min(...itemsToCompare.map((x) => x.price));
+      document.getElementById("modalTitle").textContent = titleText;
+      document.getElementById("modalSubtitle").textContent = subtitleText;
+
+      const headerCols = itemsToCompare.map((it) => {
+        const diff = it.price - minP;
+        const imgSrc = it.image || getCarImageSvgDataUrl(it);
+        return `
+          <th>
+            <img class="cmp-car-thumb" src="${imgSrc}" alt="${it.brand} ${it.model}" />
+            <div style="font-size: 0.98rem; font-weight: 800;">${it.brand} ${it.model}</div>
+            <div style="font-size: 0.78rem; color: var(--muted); font-weight: 400;">${it.version}</div>
+            <div class="diff-tag">${diff === 0 ? "En Uygun Seçenek" : "+" + fmtTL(diff) + " fark"}</div>
+          </th>
+        `;
+      }).join("");
+
+      const rows = [
+        {
+          label: "Güncel Liste Fiyatı",
+          cells: itemsToCompare.map((it) => `<strong style="font-size:1.05rem; color:#fff;">${fmtTL(it.price)}</strong>`)
+        },
+        {
+          label: "Önceki Fiyat / Değişim",
+          cells: itemsToCompare.map((it) => it.prevPrice && it.prevPrice !== it.price
+            ? `<span style="text-decoration:line-through; color:var(--muted);">${fmtTL(it.prevPrice)}</span>`
+            : `<span style="color:var(--muted);">Değişiklik yok</span>`)
+        },
+        {
+          label: "Segment",
+          cells: itemsToCompare.map((it) => `${it.segment} Segmenti`)
+        },
+        {
+          label: "Yakıt Tipi",
+          cells: itemsToCompare.map((it) => it.fuel)
+        },
+        {
+          label: "Vites",
+          cells: itemsToCompare.map((it) => it.gearbox)
+        },
+        {
+          label: "Resmi Fiyat Listesi",
+          cells: itemsToCompare.map((it) => `<a class="btn-list-link" href="${getOfficialPriceListUrl(it)}" target="_blank" rel="noopener noreferrer">Listeyi Aç ↗</a>`)
+        }
+      ];
+
+      const bodyRows = rows.map((r) => `
+        <tr>
+          <td style="font-weight: 700; background: rgba(15, 23, 42, 0.55);">${r.label}</td>
+          ${r.cells.map((c) => `<td>${c}</td>`).join("")}
+        </tr>
+      `).join("");
+
+      document.getElementById("compareTableContainer").innerHTML = `
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th style="width: 170px;">Özellik</th>
+              ${headerCols}
+            </tr>
+          </thead>
+          <tbody>${bodyRows}</tbody>
+        </table>
+      `;
+
+      document.getElementById("compareModal").classList.add("open");
+    }
+
+    function populateBrandSelect() {
+      const brands = Array.from(new Set(state.items.map((x) => x.brand))).sort((a, b) => a.localeCompare(b, "tr"));
+      const sel = document.getElementById("brandSelect");
+      sel.innerHTML = `<option value="ALL">Tüm Markalar (${brands.length})</option>` +
+        brands.map((b) => `<option value="${b}">${b}</option>`).join("");
+    }
+
+    function bindEvents() {
+      document.querySelectorAll(".seg-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.segment = btn.dataset.segment;
+          renderGrid();
+        });
+      });
+
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        state.search = e.target.value;
+        renderGrid();
+      });
+
+      document.getElementById("brandSelect").addEventListener("change", (e) => {
+        state.brand = e.target.value;
+        renderGrid();
+      });
+
+      document.getElementById("fuelSelect").addEventListener("change", (e) => {
+        state.fuel = e.target.value;
+        renderGrid();
+      });
+
+      document.getElementById("gearboxSelect").addEventListener("change", (e) => {
+        state.gearbox = e.target.value;
+        renderGrid();
+      });
+
+      document.getElementById("sortSelect").addEventListener("change", (e) => {
+        state.sort = e.target.value;
+        renderGrid();
+      });
+
+      const minInput = document.getElementById("minPriceInput");
+      const maxInput = document.getElementById("maxPriceInput");
+      const slider = document.getElementById("priceRangeSlider");
+
+      minInput.addEventListener("input", () => {
+        const v = Number(minInput.value);
+        state.minPrice = minInput.value === "" || Number.isNaN(v) ? null : v;
+        renderGrid();
+      });
+
+      maxInput.addEventListener("input", () => {
+        const v = Number(maxInput.value);
+        state.maxPrice = maxInput.value === "" || Number.isNaN(v) ? null : v;
+        if (state.maxPrice !== null) slider.value = Math.min(17000000, Math.max(500000, state.maxPrice));
+        renderGrid();
+      });
+
+      slider.addEventListener("input", () => {
+        const v = Number(slider.value);
+        maxInput.value = v;
+        state.maxPrice = v;
+        renderGrid();
+      });
+
+      document.querySelectorAll(".chip-btn").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          const mn = Number(chip.dataset.min);
+          const mx = Number(chip.dataset.max);
+          minInput.value = mn;
+          maxInput.value = mx;
+          slider.value = Math.min(17000000, mx);
+          state.minPrice = mn;
+          state.maxPrice = mx;
+          renderGrid();
+        });
+      });
+
+      document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+        state.segment = "ALL";
+        state.brand = "ALL";
+        state.fuel = "ALL";
+        state.gearbox = "ALL";
+        state.sort = "price_asc";
+        state.search = "";
+        state.minPrice = null;
+        state.maxPrice = null;
+
+        document.querySelectorAll(".seg-btn").forEach((b) => b.classList.toggle("active", b.dataset.segment === "ALL"));
+        document.getElementById("searchInput").value = "";
+        document.getElementById("brandSelect").value = "ALL";
+        document.getElementById("fuelSelect").value = "ALL";
+        document.getElementById("gearboxSelect").value = "ALL";
+        document.getElementById("sortSelect").value = "price_asc";
+        minInput.value = "";
+        maxInput.value = "";
+        slider.value = "17000000";
+        renderGrid();
+      });
+
+      document.getElementById("clearCompareBtn").addEventListener("click", () => {
+        state.selectedIds.clear();
+        renderCompareBar();
+        renderGrid();
+      });
+
+      document.getElementById("openCompareModalBtn").addEventListener("click", () => {
+        const sel = state.items.filter((x) => state.selectedIds.has(x.id));
+        openComparisonModal(
+          sel,
+          "Seçilen Araçların Fiyat Karşılaştırması",
+          `${sel.length} araç yan yana inceleniyor — en düşük fiyata göre farklar gösterilmektedir.`
+        );
+      });
+
+      document.getElementById("openCSegCompareBtn").addEventListener("click", () => {
+        let cItems = getFilteredItems().filter((x) => x.segment === "C");
+        if (!cItems.length) {
+          cItems = state.items.filter((x) => x.segment === "C").sort((a, b) => a.price - b.price);
+        }
+        const topC = cItems.slice(0, 6);
+        openComparisonModal(
+          topC,
+          "C Segmenti Fiyat Karşılaştırması",
+          `C segmentindeki ${topC.length} araç fiyatlarına göre yan yana karşılaştırılıyor.`
+        );
+      });
+
+      document.getElementById("closeModalBtn").addEventListener("click", () => {
+        document.getElementById("compareModal").classList.remove("open");
+      });
+
+      document.getElementById("compareModal").addEventListener("click", (e) => {
+        if (e.target.id === "compareModal") {
+          document.getElementById("compareModal").classList.remove("open");
+        }
+      });
+    }
+
+    async function init() {
+      bindEvents();
+      try {
+        const res = await fetch("data/prices.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("data/prices.json yüklenemedi");
+        const data = await res.json();
+        state.items = Array.isArray(data.items) ? data.items : [];
+        if (data.updatedAt) {
+          const dt = new Date(data.updatedAt);
+          document.getElementById("updatedAtStat").textContent = Number.isNaN(dt.getTime())
+            ? data.updatedAt
+            : dt.toLocaleString("tr-TR");
+        }
+      } catch (err) {
+        console.warn("data/prices.json okunamadı, yedek veri kullanılıyor:", err);
+        state.items = [];
+      }
+      populateBrandSelect();
+      renderGrid();
+    }
+
+    init();
+  </script>
 </body>
 </html>
