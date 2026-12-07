@@ -1,220 +1,220 @@
 {
- "updatedAt": "2026-12-07T13:36:00+00:00",
+ "updatedAt": "2026-12-07T16:44:00+03:00",
  "demo": false,
  "brands": {
   "Audi": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 12,
    "sourceUrl": "https://www.audi.com.tr",
    "error": null
   },
   "BMW": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 17,
    "sourceUrl": "https://www.bmw.com.tr",
    "error": null
   },
   "BYD": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 5,
    "sourceUrl": "https://www.bydauto.com.tr",
    "error": null
   },
   "Chery": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 6,
    "sourceUrl": "https://www.cherytr.com",
    "error": null
   },
   "Citroën": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 9,
    "sourceUrl": "https://www.citroen.com.tr",
    "error": null
   },
   "Cupra": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 5,
    "sourceUrl": "https://www.cupraofficial.com.tr",
    "error": null
   },
   "Dacia": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 11,
-   "sourceUrl": "https://www.dacia.com.tr",
+   "sourceUrl": "https://www.dacia.com.tr/araclar/sandero-stepway.html",
    "error": null
   },
   "Fiat": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 16,
-   "sourceUrl": "https://www.fiat.com.tr",
+   "sourceUrl": "https://www.fiat.com.tr/otomobiller/topolino",
    "error": null
   },
   "Ford": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 9,
    "sourceUrl": "https://www.ford.com.tr",
    "error": null
   },
   "Honda": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 7,
    "sourceUrl": "https://www.honda.com.tr",
    "error": null
   },
   "Hyundai": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 16,
    "sourceUrl": "https://www.hyundai.com/tr",
    "error": null
   },
   "Jeep": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 3,
    "sourceUrl": "https://www.jeep.com.tr",
    "error": null
   },
   "Kia": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 22,
    "sourceUrl": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
    "error": null
   },
   "Lexus": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 3,
    "sourceUrl": "https://www.lexus.com.tr",
    "error": null
   },
   "MG": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 4,
    "sourceUrl": "https://www.mgmotor.com.tr",
    "error": null
   },
   "MINI": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 2,
    "sourceUrl": "https://www.mini.com.tr",
    "error": null
   },
   "Mazda": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 2,
    "sourceUrl": "https://www.mazda.com.tr",
    "error": null
   },
   "Mercedes-Benz": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 13,
    "sourceUrl": "https://www.mercedes-benz.com.tr",
    "error": null
   },
   "Nissan": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 2,
    "sourceUrl": "https://www.nissan.com.tr",
    "error": null
   },
   "Opel": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 10,
    "sourceUrl": "https://www.opel.com.tr",
    "error": null
   },
   "Peugeot": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 12,
    "sourceUrl": "https://www.peugeot.com.tr",
    "error": null
   },
   "Renault": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 15,
-   "sourceUrl": "https://www.renault.com.tr",
+   "sourceUrl": "https://www.renault.com.tr/araclar/clio.html",
    "error": null
   },
   "SEAT": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 4,
    "sourceUrl": "https://www.seat.com.tr",
    "error": null
   },
   "Subaru": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 2,
    "sourceUrl": "https://www.subaru.com.tr",
    "error": null
   },
   "Suzuki": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 3,
    "sourceUrl": "https://www.suzuki.com.tr",
    "error": null
   },
   "Tesla": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 4,
    "sourceUrl": "https://www.tesla.com/tr_tr",
    "error": null
   },
   "Togg": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 6,
    "sourceUrl": "https://www.togg.com.tr",
    "error": null
   },
   "Toyota": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 17,
    "sourceUrl": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
    "error": null
   },
   "Volkswagen": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 14,
    "sourceUrl": "https://www.vw.com.tr",
    "error": null
   },
   "Volvo": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 13,
    "sourceUrl": "https://www.volvocars.com/tr",
    "error": null
   },
   "Škoda": {
    "status": "ok",
-   "updatedAt": "2026-12-07T13:36:00+00:00",
+   "updatedAt": "2026-12-07T16:44:00+03:00",
    "count": 13,
    "sourceUrl": "https://www.skoda.com.tr",
    "error": null
@@ -231,7 +231,7 @@
    "segment": "C",
    "price": 3780000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c91b0bf1b057",
@@ -243,9 +243,9 @@
    "segment": "C",
    "price": 3614716,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3680000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "23433594909a",
@@ -257,7 +257,7 @@
    "segment": "C",
    "price": 3890000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "17d5e6f73ae6",
@@ -269,7 +269,7 @@
    "segment": "D",
    "price": 4290000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "783fac6073fb",
@@ -281,9 +281,9 @@
    "segment": "E",
    "price": 5650000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 5750000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "de37a7664544",
@@ -295,7 +295,7 @@
    "segment": "B",
    "price": 2890000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "36c3c25ded10",
@@ -307,9 +307,9 @@
    "segment": "C",
    "price": 3690000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3760000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6c84f6937c64",
@@ -321,7 +321,7 @@
    "segment": "C",
    "price": 3980000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c63786406065",
@@ -333,7 +333,7 @@
    "segment": "C",
    "price": 3890000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a2339c69c57c",
@@ -345,7 +345,7 @@
    "segment": "D",
    "price": 5890000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "40b594956f9c",
@@ -357,7 +357,7 @@
    "segment": "E",
    "price": 9450000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "03c2618f3775",
@@ -369,7 +369,7 @@
    "segment": "E",
    "price": 7950000,
    "url": "https://www.audi.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a196b2adf63b",
@@ -381,9 +381,9 @@
    "segment": "C",
    "price": 4079500,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 4150000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "9e02b3609d08",
@@ -395,7 +395,7 @@
    "segment": "C",
    "price": 4340000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "9f9f4e55f64d",
@@ -407,7 +407,7 @@
    "segment": "C",
    "price": 4190000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "5a7fea6f1b92",
@@ -419,7 +419,7 @@
    "segment": "D",
    "price": 4240000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "30c2f18b61d8",
@@ -431,7 +431,7 @@
    "segment": "D",
    "price": 4490000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "48bbdc2fd315",
@@ -443,7 +443,7 @@
    "segment": "E",
    "price": 4890000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "17e3bf127be9",
@@ -455,9 +455,9 @@
    "segment": "E",
    "price": 5150000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 5250000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0d58bd3cdfa1",
@@ -469,7 +469,7 @@
    "segment": "C",
    "price": 4280000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "89ab6195f6db",
@@ -481,7 +481,7 @@
    "segment": "D",
    "price": 5690000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a24df2bb07da",
@@ -493,7 +493,7 @@
    "segment": "E",
    "price": 9850000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "313b7cd2a253",
@@ -505,7 +505,7 @@
    "segment": "F",
    "price": 13900000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "4ca4a55c2653",
@@ -517,9 +517,9 @@
    "segment": "D",
    "price": 4780000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 4850000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "51830931743c",
@@ -531,7 +531,7 @@
    "segment": "E",
    "price": 5890000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e3fe50568e60",
@@ -543,9 +543,9 @@
    "segment": "F",
    "price": 12950000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 13200000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e78707f3d74f",
@@ -557,9 +557,9 @@
    "segment": "C",
    "price": 3190000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3260000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d57ed10d88b1",
@@ -571,7 +571,7 @@
    "segment": "C",
    "price": 3440000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6998e7082214",
@@ -583,7 +583,7 @@
    "segment": "C",
    "price": 3380000,
    "url": "https://www.bmw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e9c35bbc3a5d",
@@ -595,7 +595,7 @@
    "segment": "C",
    "price": 1960000,
    "url": "https://www.bydauto.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "9ed00dd34879",
@@ -607,7 +607,7 @@
    "segment": "C",
    "price": 2090000,
    "url": "https://www.bydauto.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e773e4ce721a",
@@ -619,9 +619,9 @@
    "segment": "C",
    "price": 1840000,
    "url": "https://www.bydauto.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1890000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3bf9a51070c7",
@@ -633,7 +633,7 @@
    "segment": "D",
    "price": 3772000,
    "url": "https://www.bydauto.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "045c81b4e7e5",
@@ -645,9 +645,9 @@
    "segment": "D",
    "price": 2690000,
    "url": "https://www.bydauto.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2750000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e8fea73ff107",
@@ -659,9 +659,9 @@
    "segment": "C",
    "price": 2260000,
    "url": "https://www.cherytr.com",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2310000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "245b3b5cb8f3",
@@ -673,7 +673,7 @@
    "segment": "C",
    "price": 2040000,
    "url": "https://www.cherytr.com",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "dc0210dadb72",
@@ -685,7 +685,7 @@
    "segment": "C",
    "price": 2180000,
    "url": "https://www.cherytr.com",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f27eed30e375",
@@ -697,9 +697,9 @@
    "segment": "C",
    "price": 2390000,
    "url": "https://www.cherytr.com",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2450000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b079e28bd334",
@@ -711,7 +711,7 @@
    "segment": "D",
    "price": 2480000,
    "url": "https://www.cherytr.com",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "2f0396d8dbdc",
@@ -723,7 +723,7 @@
    "segment": "D",
    "price": 2690000,
    "url": "https://www.cherytr.com",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c947afc17d00",
@@ -735,7 +735,7 @@
    "segment": "A",
    "price": 569000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a3c2c2ab9cc1",
@@ -747,7 +747,7 @@
    "segment": "C",
    "price": 2095000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "05738551292e",
@@ -759,7 +759,7 @@
    "segment": "B",
    "price": 1545000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "2521adafda89",
@@ -771,7 +771,7 @@
    "segment": "B",
    "price": 2040000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0072bc74fb9d",
@@ -783,7 +783,7 @@
    "segment": "C",
    "price": 2090000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b3db8b87768a",
@@ -795,9 +795,9 @@
    "segment": "C",
    "price": 2260000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2310000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "38a83648bd34",
@@ -809,7 +809,7 @@
    "segment": "C",
    "price": 2310000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3dc13786694e",
@@ -821,7 +821,7 @@
    "segment": "C",
    "price": 2740000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "46ebe4f0ca6b",
@@ -833,9 +833,9 @@
    "segment": "B",
    "price": 1690000,
    "url": "https://www.citroen.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1740000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ceef9be3fee9",
@@ -847,7 +847,7 @@
    "segment": "C",
    "price": 2490000,
    "url": "https://www.cupraofficial.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "96e712395a51",
@@ -859,7 +859,7 @@
    "segment": "C",
    "price": 2790000,
    "url": "https://www.cupraofficial.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "cddf1a23fce9",
@@ -871,7 +871,7 @@
    "segment": "C",
    "price": 2980000,
    "url": "https://www.cupraofficial.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ba62a7b98e0e",
@@ -883,9 +883,9 @@
    "segment": "C",
    "price": 2755100,
    "url": "https://www.cupraofficial.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2810000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0193eb403f28",
@@ -897,7 +897,7 @@
    "segment": "C",
    "price": 3290000,
    "url": "https://www.cupraofficial.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f788cafd36ee",
@@ -908,8 +908,8 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 2240000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.dacia.com.tr/araclar/bigster.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6af3c1a69b44",
@@ -920,10 +920,10 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 2480000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.dacia.com.tr/araclar/bigster.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2520000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e04d713b8654",
@@ -934,10 +934,10 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 1699000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.dacia.com.tr/araclar/duster.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1865000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7088f330785a",
@@ -948,10 +948,10 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 1940000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.dacia.com.tr/araclar/duster.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1980000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6127c9584f07",
@@ -962,8 +962,8 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 2095000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.dacia.com.tr/araclar/duster.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "4c5426fffcdb",
@@ -974,8 +974,8 @@
    "gearbox": "Manuel",
    "segment": "B",
    "price": 1590000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.dacia.com.tr/araclar/jogger.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "257ebd14a310",
@@ -986,10 +986,10 @@
    "gearbox": "Manuel",
    "segment": "B",
    "price": 1745000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.dacia.com.tr/araclar/jogger.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1780000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "8f1fa5a61a24",
@@ -1000,8 +1000,8 @@
    "gearbox": "Manuel",
    "segment": "B",
    "price": 1328000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.dacia.com.tr/araclar/sandero-stepway.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "cd9a58404cbe",
@@ -1012,10 +1012,10 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1540000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.dacia.com.tr/araclar/sandero-stepway.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1570000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d167fb1b0480",
@@ -1026,8 +1026,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1625000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.dacia.com.tr/araclar/sandero-stepway.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "597bcce8a738",
@@ -1038,8 +1038,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1645000,
-   "url": "https://www.dacia.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.dacia.com.tr/araclar/sandero-stepway.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "bb19eb38c752",
@@ -1050,10 +1050,10 @@
    "gearbox": "Otomatik",
    "segment": "A",
    "price": 1895900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.fiat.com.tr/otomobiller/500e",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1935900,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c4f66f31de75",
@@ -1064,8 +1064,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1697900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/600",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0636953ffbd4",
@@ -1076,10 +1076,10 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1969900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.fiat.com.tr/otomobiller/600",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2010000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "cfbdae873bd3",
@@ -1091,7 +1091,7 @@
    "segment": "C",
    "price": 1890000,
    "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6dccbb684c85",
@@ -1102,8 +1102,8 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 1569900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/egea-cross/fiyat-listesi",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6f2c3c4acb11",
@@ -1114,10 +1114,10 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 1659900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.fiat.com.tr/otomobiller/egea-cross/fiyat-listesi",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1699900,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "cd277cf087a5",
@@ -1128,8 +1128,8 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 2065900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/egea-cross/fiyat-listesi",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "71dd2ebc7768",
@@ -1140,8 +1140,8 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 1449900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/egea-sedan/fiyat-listesi",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "5d5eeb3df406",
@@ -1152,8 +1152,8 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 1539900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/egea-sedan/fiyat-listesi",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ef40047f9a6a",
@@ -1164,8 +1164,8 @@
    "gearbox": "Manuel",
    "segment": "C",
    "price": 1639900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/egea-sedan/fiyat-listesi",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b504abbcbb6c",
@@ -1176,8 +1176,8 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 1849900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/egea-sedan/fiyat-listesi",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "8effd5ccf883",
@@ -1188,10 +1188,10 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 1990900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.fiat.com.tr/otomobiller/egea-sedan/fiyat-listesi",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2030900,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "2e8643d69b41",
@@ -1202,8 +1202,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1449900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/grande-panda",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0c86bfc78b4b",
@@ -1214,8 +1214,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1569900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/grande-panda",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d522be805651",
@@ -1226,8 +1226,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1599900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/grande-panda",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "4f979ac78017",
@@ -1238,8 +1238,8 @@
    "gearbox": "Otomatik",
    "segment": "A",
    "price": 589900,
-   "url": "https://www.fiat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.fiat.com.tr/otomobiller/topolino",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "5307c7abd003",
@@ -1251,7 +1251,7 @@
    "segment": "D",
    "price": 2890000,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b420b45bbc3d",
@@ -1263,9 +1263,9 @@
    "segment": "C",
    "price": 2290000,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2340000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "84bc150f0150",
@@ -1277,7 +1277,7 @@
    "segment": "C",
    "price": 2480000,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b1a5cd640ded",
@@ -1289,7 +1289,7 @@
    "segment": "C",
    "price": 2490000,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f435768cae52",
@@ -1301,7 +1301,7 @@
    "segment": "C",
    "price": 2960000,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "2f28283f9902",
@@ -1313,9 +1313,9 @@
    "segment": "B",
    "price": 2171100,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2230000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1eaad2644cdc",
@@ -1327,7 +1327,7 @@
    "segment": "B",
    "price": 2440000,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "8409a9180c8e",
@@ -1339,7 +1339,7 @@
    "segment": "B",
    "price": 2190000,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c502086e7642",
@@ -1351,7 +1351,7 @@
    "segment": "B",
    "price": 1890000,
    "url": "https://www.ford.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0308e25d2b40",
@@ -1363,7 +1363,7 @@
    "segment": "D",
    "price": 4490000,
    "url": "https://www.honda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "052ef3d5909f",
@@ -1375,7 +1375,7 @@
    "segment": "C",
    "price": 2540000,
    "url": "https://www.honda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "5f3fd9065941",
@@ -1387,9 +1387,9 @@
    "segment": "C",
    "price": 2660000,
    "url": "https://www.honda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2710000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "38480f03365c",
@@ -1401,7 +1401,7 @@
    "segment": "C",
    "price": 2790000,
    "url": "https://www.honda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "9c960dae04c1",
@@ -1413,9 +1413,9 @@
    "segment": "C",
    "price": 2650000,
    "url": "https://www.honda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2720000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "fd6683d9a5ce",
@@ -1427,9 +1427,9 @@
    "segment": "B",
    "price": 2190000,
    "url": "https://www.honda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2240000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e1c067910deb",
@@ -1441,7 +1441,7 @@
    "segment": "C",
    "price": 3290000,
    "url": "https://www.honda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "30c812066eca",
@@ -1453,7 +1453,7 @@
    "segment": "B",
    "price": 1690000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7b80ecd23098",
@@ -1465,9 +1465,9 @@
    "segment": "B",
    "price": 1885000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1920000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "bf590d2e575f",
@@ -1479,7 +1479,7 @@
    "segment": "B",
    "price": 2045000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e340290a8b84",
@@ -1491,7 +1491,7 @@
    "segment": "C",
    "price": 2140000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f52d9d0e0972",
@@ -1503,7 +1503,7 @@
    "segment": "B",
    "price": 1645000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c27b6ec481ff",
@@ -1515,7 +1515,7 @@
    "segment": "D",
    "price": 3290000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "57bf9a1b9517",
@@ -1527,7 +1527,7 @@
    "segment": "D",
    "price": 3490000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "357c68d8b1f9",
@@ -1539,7 +1539,7 @@
    "segment": "B",
    "price": 2290000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c7cf4368c0df",
@@ -1551,9 +1551,9 @@
    "segment": "C",
    "price": 2790000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2840000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3685b6233e8c",
@@ -1565,7 +1565,7 @@
    "segment": "C",
    "price": 3190000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "5b32d8e9fb55",
@@ -1577,9 +1577,9 @@
    "segment": "C",
    "price": 3580000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3650000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "fb7b2cdd8050",
@@ -1591,7 +1591,7 @@
    "segment": "A",
    "price": 1420000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "fb20501d3082",
@@ -1603,7 +1603,7 @@
    "segment": "B",
    "price": 1575000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "189c0a3f8399",
@@ -1615,7 +1615,7 @@
    "segment": "B",
    "price": 1745000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "8c5e6ea0519e",
@@ -1627,9 +1627,9 @@
    "segment": "B",
    "price": 1898165,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1930000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "365b88c32d6c",
@@ -1641,7 +1641,7 @@
    "segment": "C",
    "price": 2180000,
    "url": "https://www.hyundai.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c4854bf06243",
@@ -1653,7 +1653,7 @@
    "segment": "B",
    "price": 2240000,
    "url": "https://www.jeep.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b8b34fa2e5f3",
@@ -1665,9 +1665,9 @@
    "segment": "C",
    "price": 2890000,
    "url": "https://www.jeep.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2940000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c581ec147590",
@@ -1679,7 +1679,7 @@
    "segment": "B",
    "price": 2190000,
    "url": "https://www.jeep.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "49029926c6f8",
@@ -1691,9 +1691,9 @@
    "segment": "B",
    "price": 1749000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1819000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "426f9aa32077",
@@ -1705,9 +1705,9 @@
    "segment": "B",
    "price": 2099000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2199000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "80d0914e5c7d",
@@ -1719,7 +1719,7 @@
    "segment": "C",
    "price": 2450000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "796333e84138",
@@ -1731,7 +1731,7 @@
    "segment": "C",
    "price": 3199000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "8c849189ca9b",
@@ -1743,7 +1743,7 @@
    "segment": "C",
    "price": 3790000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "bba3b6c67465",
@@ -1755,9 +1755,9 @@
    "segment": "E",
    "price": 6390000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 6540000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a5f1512da58c",
@@ -1769,9 +1769,9 @@
    "segment": "E",
    "price": 7720000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 7870000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "62fdf9756619",
@@ -1783,7 +1783,7 @@
    "segment": "A",
    "price": 1460000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "057253a90bd1",
@@ -1795,7 +1795,7 @@
    "segment": "A",
    "price": 1470000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c2c6e2f64351",
@@ -1807,9 +1807,9 @@
    "segment": "C",
    "price": 2249000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2549000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "63a5881f470a",
@@ -1821,9 +1821,9 @@
    "segment": "C",
    "price": 3149000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3399000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "47e3ef7a8a4f",
@@ -1835,9 +1835,9 @@
    "segment": "D",
    "price": 5780000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 5980000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f5894ba82b0c",
@@ -1849,9 +1849,9 @@
    "segment": "D",
    "price": 6380000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 6530000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "18a1003f7377",
@@ -1863,9 +1863,9 @@
    "segment": "C",
    "price": 2139000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2249000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b123814976f7",
@@ -1877,9 +1877,9 @@
    "segment": "C",
    "price": 2387000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2550000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "36a62e6ce2bb",
@@ -1891,9 +1891,9 @@
    "segment": "C",
    "price": 2650000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2750000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "77235228042d",
@@ -1905,9 +1905,9 @@
    "segment": "C",
    "price": 2925000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3075000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "5ef494cd84d3",
@@ -1919,9 +1919,9 @@
    "segment": "C",
    "price": 3240000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3340000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "62bcd56bc023",
@@ -1933,9 +1933,9 @@
    "segment": "C",
    "price": 3250000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3500000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e25702046b76",
@@ -1947,9 +1947,9 @@
    "segment": "B",
    "price": 1830000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1960000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7e0f3aabaa33",
@@ -1961,9 +1961,9 @@
    "segment": "B",
    "price": 1875000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1995000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "57b275f6a7dc",
@@ -1975,9 +1975,9 @@
    "segment": "B",
    "price": 2190000,
    "url": "https://www.kia.com/tr/satis-merkezi/fiyat-listesi.html",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2290000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e1f9d68c25b3",
@@ -1989,7 +1989,7 @@
    "segment": "B",
    "price": 2890000,
    "url": "https://www.lexus.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c58f75dac3a1",
@@ -2001,9 +2001,9 @@
    "segment": "D",
    "price": 5890000,
    "url": "https://www.lexus.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 5990000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1f43b912553d",
@@ -2015,7 +2015,7 @@
    "segment": "E",
    "price": 7950000,
    "url": "https://www.lexus.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ccbfa15bef35",
@@ -2027,7 +2027,7 @@
    "segment": "C",
    "price": 2240000,
    "url": "https://www.mgmotor.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0ed1689f797a",
@@ -2039,7 +2039,7 @@
    "segment": "C",
    "price": 1740000,
    "url": "https://www.mgmotor.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c364b80ba4dc",
@@ -2051,9 +2051,9 @@
    "segment": "C",
    "price": 2090000,
    "url": "https://www.mgmotor.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2140000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1777aef261f7",
@@ -2065,7 +2065,7 @@
    "segment": "B",
    "price": 2385000,
    "url": "https://www.mgmotor.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "eea103545ef6",
@@ -2077,7 +2077,7 @@
    "segment": "B",
    "price": 2490000,
    "url": "https://www.mini.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "4dafd9cbc4e1",
@@ -2089,9 +2089,9 @@
    "segment": "C",
    "price": 3590000,
    "url": "https://www.mini.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3660000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "43da23b395f7",
@@ -2103,7 +2103,7 @@
    "segment": "C",
    "price": 2790000,
    "url": "https://www.mazda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d8880a4596f2",
@@ -2115,9 +2115,9 @@
    "segment": "D",
    "price": 4850000,
    "url": "https://www.mazda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 4950000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "4959ea010cbd",
@@ -2129,9 +2129,9 @@
    "segment": "C",
    "price": 3420500,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3490000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "767fdb79838c",
@@ -2143,9 +2143,9 @@
    "segment": "D",
    "price": 4480000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 4560000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "cba1191b4a19",
@@ -2157,7 +2157,7 @@
    "segment": "D",
    "price": 4790000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "bddcba1b6a75",
@@ -2169,7 +2169,7 @@
    "segment": "C",
    "price": 3640000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b478deeb0547",
@@ -2181,7 +2181,7 @@
    "segment": "E",
    "price": 5350000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7dd0426327dd",
@@ -2193,9 +2193,9 @@
    "segment": "C",
    "price": 3180000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3250000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3746ad23945b",
@@ -2207,7 +2207,7 @@
    "segment": "C",
    "price": 3320000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1d88063428ad",
@@ -2219,7 +2219,7 @@
    "segment": "E",
    "price": 5490000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "37e153f676fa",
@@ -2231,7 +2231,7 @@
    "segment": "C",
    "price": 3580000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a1c3e71a8048",
@@ -2243,7 +2243,7 @@
    "segment": "C",
    "price": 3790000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "43e290917c18",
@@ -2255,7 +2255,7 @@
    "segment": "C",
    "price": 3940000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "8f3213c3ce35",
@@ -2267,7 +2267,7 @@
    "segment": "D",
    "price": 6190000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "cbab38c400f0",
@@ -2279,7 +2279,7 @@
    "segment": "F",
    "price": 16800000,
    "url": "https://www.mercedes-benz.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "98c91b746e58",
@@ -2291,9 +2291,9 @@
    "segment": "B",
    "price": 1999000,
    "url": "https://www.nissan.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2050000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c68f11acfb2e",
@@ -2305,7 +2305,7 @@
    "segment": "C",
    "price": 2690000,
    "url": "https://www.nissan.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3c07c31a8c00",
@@ -2317,7 +2317,7 @@
    "segment": "C",
    "price": 2295000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "73a6c76e88c2",
@@ -2329,7 +2329,7 @@
    "segment": "C",
    "price": 2080000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b9ed959e8171",
@@ -2341,7 +2341,7 @@
    "segment": "B",
    "price": 1595000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d4fc7da4fb02",
@@ -2353,9 +2353,9 @@
    "segment": "B",
    "price": 1920000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1960000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "74f13f917c39",
@@ -2367,7 +2367,7 @@
    "segment": "B",
    "price": 1995000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "eda0b0efe6f8",
@@ -2379,7 +2379,7 @@
    "segment": "B",
    "price": 2090000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6a9df6cb2a91",
@@ -2391,9 +2391,9 @@
    "segment": "C",
    "price": 2740000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2790000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "31370678199e",
@@ -2405,7 +2405,7 @@
    "segment": "C",
    "price": 2990000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d52a42a2d3ca",
@@ -2417,9 +2417,9 @@
    "segment": "B",
    "price": 2190000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2240000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0468f82e438f",
@@ -2431,7 +2431,7 @@
    "segment": "B",
    "price": 2360000,
    "url": "https://www.opel.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "5e0f584d3fb5",
@@ -2443,9 +2443,9 @@
    "segment": "B",
    "price": 2240000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2290000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7cee5f703416",
@@ -2457,7 +2457,7 @@
    "segment": "B",
    "price": 2460000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "9b7ba0410420",
@@ -2469,7 +2469,7 @@
    "segment": "B",
    "price": 1840000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1ea40dda500a",
@@ -2481,7 +2481,7 @@
    "segment": "C",
    "price": 2890000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "54983b77b516",
@@ -2493,9 +2493,9 @@
    "segment": "C",
    "price": 3190000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3250000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ad33ee217c6b",
@@ -2507,7 +2507,7 @@
    "segment": "C",
    "price": 2380000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "24aa00f840e9",
@@ -2519,9 +2519,9 @@
    "segment": "C",
    "price": 2790000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2850000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e981dc1ef1d6",
@@ -2533,7 +2533,7 @@
    "segment": "D",
    "price": 3390000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "02da9b92e90e",
@@ -2545,7 +2545,7 @@
    "segment": "B",
    "price": 2295000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "472bdf0829d8",
@@ -2557,9 +2557,9 @@
    "segment": "B",
    "price": 2080000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2130000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "aa9423db539c",
@@ -2571,7 +2571,7 @@
    "segment": "C",
    "price": 3150000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e344d08b8c0a",
@@ -2583,7 +2583,7 @@
    "segment": "C",
    "price": 2140000,
    "url": "https://www.peugeot.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "12f06d93e1f0",
@@ -2594,10 +2594,10 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 2680000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.renault.com.tr/araclar/austral.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2720000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6d244b3a2461",
@@ -2608,8 +2608,8 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 2890000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.renault.com.tr/araclar/austral.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e93eb644bcb9",
@@ -2621,9 +2621,9 @@
    "segment": "C",
    "price": 2340000,
    "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2899000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "fa1724d5c98f",
@@ -2634,10 +2634,10 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 2090000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.renault.com.tr/araclar/captur.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2120000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f79565783661",
@@ -2648,8 +2648,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 2295000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.renault.com.tr/araclar/captur.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1c73678722d8",
@@ -2660,10 +2660,10 @@
    "gearbox": "Manuel",
    "segment": "B",
    "price": 1715000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.renault.com.tr/araclar/clio.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1745000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "4936dca94a33",
@@ -2674,8 +2674,8 @@
    "gearbox": "Manuel",
    "segment": "B",
    "price": 1765000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.renault.com.tr/araclar/clio.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f62a0587ffc8",
@@ -2686,8 +2686,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 1830000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.renault.com.tr/araclar/clio.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "8d5cd60d3cfe",
@@ -2698,10 +2698,10 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 2035000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.renault.com.tr/araclar/clio.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2065000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "dfea31443d9a",
@@ -2712,8 +2712,8 @@
    "gearbox": "Otomatik",
    "segment": "B",
    "price": 2240000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.renault.com.tr/araclar/clio.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "894eba104271",
@@ -2724,8 +2724,8 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 2350000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.renault.com.tr/araclar/megane-e-tech.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a44de7c42123",
@@ -2736,10 +2736,10 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 1599000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.renault.com.tr/araclar/megane-sedan.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 1841000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "356834992901",
@@ -2750,8 +2750,8 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 1895000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.renault.com.tr/araclar/megane-sedan.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "10da587b1617",
@@ -2762,10 +2762,10 @@
    "gearbox": "Otomatik",
    "segment": "C",
    "price": 2040000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "url": "https://www.renault.com.tr/araclar/megane-sedan.html",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2080000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1329f30f6d06",
@@ -2776,8 +2776,8 @@
    "gearbox": "Otomatik",
    "segment": "D",
    "price": 3390000,
-   "url": "https://www.renault.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "url": "https://www.renault.com.tr/araclar/rafale.html",
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "cbe498a4ee15",
@@ -2789,7 +2789,7 @@
    "segment": "B",
    "price": 2140000,
    "url": "https://www.seat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "aadb7303b1fd",
@@ -2801,9 +2801,9 @@
    "segment": "C",
    "price": 2740000,
    "url": "https://www.seat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2790000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "fd86c7248a28",
@@ -2815,9 +2815,9 @@
    "segment": "B",
    "price": 1985100,
    "url": "https://www.seat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2030000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "192e139b0e07",
@@ -2829,7 +2829,7 @@
    "segment": "C",
    "price": 2590000,
    "url": "https://www.seat.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "cc825c80ac25",
@@ -2841,9 +2841,9 @@
    "segment": "C",
    "price": 3977671,
    "url": "https://www.subaru.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 4050000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "142bd6366181",
@@ -2855,7 +2855,7 @@
    "segment": "D",
    "price": 4390000,
    "url": "https://www.subaru.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "49bed0ea0c3e",
@@ -2867,7 +2867,7 @@
    "segment": "C",
    "price": 2490000,
    "url": "https://www.suzuki.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "aaa4e44c68e4",
@@ -2879,9 +2879,9 @@
    "segment": "B",
    "price": 2079000,
    "url": "https://www.suzuki.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2120000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3c2c45a00e60",
@@ -2893,7 +2893,7 @@
    "segment": "C",
    "price": 2280000,
    "url": "https://www.suzuki.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f0e963991c9d",
@@ -2905,7 +2905,7 @@
    "segment": "D",
    "price": 2490000,
    "url": "https://www.tesla.com/tr_tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1a62181980af",
@@ -2917,7 +2917,7 @@
    "segment": "D",
    "price": 2490000,
    "url": "https://www.tesla.com/tr_tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7211fba41c54",
@@ -2929,9 +2929,9 @@
    "segment": "D",
    "price": 3190000,
    "url": "https://www.tesla.com/tr_tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3260000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0dfab8e48ddd",
@@ -2943,7 +2943,7 @@
    "segment": "D",
    "price": 3790000,
    "url": "https://www.tesla.com/tr_tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ccdb8de6edf2",
@@ -2955,7 +2955,7 @@
    "segment": "D",
    "price": 1980000,
    "url": "https://www.togg.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b6c6e07117a7",
@@ -2967,7 +2967,7 @@
    "segment": "D",
    "price": 2390000,
    "url": "https://www.togg.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3b593b47717d",
@@ -2979,7 +2979,7 @@
    "segment": "C",
    "price": 1909048,
    "url": "https://www.togg.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ccb257620582",
@@ -2991,7 +2991,7 @@
    "segment": "C",
    "price": 2120000,
    "url": "https://www.togg.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "faef3f6e945d",
@@ -3003,9 +3003,9 @@
    "segment": "C",
    "price": 2340000,
    "url": "https://www.togg.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2390000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b88a9eb7a22c",
@@ -3017,7 +3017,7 @@
    "segment": "C",
    "price": 2890000,
    "url": "https://www.togg.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ffaa8c2e14f0",
@@ -3029,9 +3029,9 @@
    "segment": "C",
    "price": 2290000,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2867000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e17901a40fc8",
@@ -3043,9 +3043,9 @@
    "segment": "C",
    "price": 2566500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3120000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "8a75e5719e7e",
@@ -3057,9 +3057,9 @@
    "segment": "C",
    "price": 3203500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3497000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "e45b7f7744cd",
@@ -3071,9 +3071,9 @@
    "segment": "C",
    "price": 3381500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3658000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a65e40201bf2",
@@ -3085,9 +3085,9 @@
    "segment": "C",
    "price": 1973500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2554000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f2c4d0536fea",
@@ -3099,9 +3099,9 @@
    "segment": "C",
    "price": 2158500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2762000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b2c59f4062ba",
@@ -3113,9 +3113,9 @@
    "segment": "C",
    "price": 2283500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2913500,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "41028155218c",
@@ -3127,9 +3127,9 @@
    "segment": "C",
    "price": 2296500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3134500,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "5577a748bfd3",
@@ -3141,9 +3141,9 @@
    "segment": "C",
    "price": 2388000,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3306000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "92786109e552",
@@ -3155,9 +3155,9 @@
    "segment": "C",
    "price": 2907500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3422000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ed5e133fdf2d",
@@ -3169,9 +3169,9 @@
    "segment": "C",
    "price": 2998500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3524000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f34618c52cce",
@@ -3183,9 +3183,9 @@
    "segment": "C",
    "price": 3658500,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 4301500,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "9224f30514c7",
@@ -3197,9 +3197,9 @@
    "segment": "C",
    "price": 2328000,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2968000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "ee0c905a6ca3",
@@ -3211,9 +3211,9 @@
    "segment": "C",
    "price": 2903000,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3058500,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "b56c245031ac",
@@ -3225,9 +3225,9 @@
    "segment": "C",
    "price": 2490000,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2890000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d77f7a249da1",
@@ -3239,9 +3239,9 @@
    "segment": "C",
    "price": 2640000,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3040000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d813703bd837",
@@ -3253,9 +3253,9 @@
    "segment": "C",
    "price": 2990000,
    "url": "https://turkiye.toyota.com.tr/middle/fiyat-listesi/",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3320000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "bfe1afa75ac4",
@@ -3267,7 +3267,7 @@
    "segment": "C",
    "price": 2490000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "468dffe99743",
@@ -3279,7 +3279,7 @@
    "segment": "C",
    "price": 2680000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f0e18d6526f1",
@@ -3291,9 +3291,9 @@
    "segment": "C",
    "price": 2890000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2940000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "2169a53ba819",
@@ -3305,7 +3305,7 @@
    "segment": "C",
    "price": 3250000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0e06279000f2",
@@ -3317,9 +3317,9 @@
    "segment": "D",
    "price": 3790000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3850000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "310fafd9bda4",
@@ -3331,7 +3331,7 @@
    "segment": "D",
    "price": 4120000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "deffff970ebb",
@@ -3343,7 +3343,7 @@
    "segment": "B",
    "price": 1895000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "98910f1396c4",
@@ -3355,7 +3355,7 @@
    "segment": "B",
    "price": 2140000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a2e566a83cec",
@@ -3367,9 +3367,9 @@
    "segment": "B",
    "price": 2245000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2285000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d3d3761f083b",
@@ -3381,7 +3381,7 @@
    "segment": "B",
    "price": 2292100,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "d77a5212025a",
@@ -3393,7 +3393,7 @@
    "segment": "B",
    "price": 2540000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "61700cd19427",
@@ -3405,7 +3405,7 @@
    "segment": "C",
    "price": 3090000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3002e4d8cac3",
@@ -3417,7 +3417,7 @@
    "segment": "C",
    "price": 3360000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "08935f776db7",
@@ -3429,7 +3429,7 @@
    "segment": "C",
    "price": 3580000,
    "url": "https://www.vw.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "3ca3222bac96",
@@ -3441,7 +3441,7 @@
    "segment": "C",
    "price": 2980000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "102045601e37",
@@ -3453,7 +3453,7 @@
    "segment": "B",
    "price": 2180000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "f2ae09e7ac89",
@@ -3465,7 +3465,7 @@
    "segment": "B",
    "price": 2460000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7be1e206f52b",
@@ -3477,9 +3477,9 @@
    "segment": "B",
    "price": 2940000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3010000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "df76993c9919",
@@ -3491,7 +3491,7 @@
    "segment": "C",
    "price": 2790000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7e405e04db57",
@@ -3503,7 +3503,7 @@
    "segment": "E",
    "price": 7850000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "139b9521bfc5",
@@ -3515,7 +3515,7 @@
    "segment": "D",
    "price": 3980000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "699677bc6caa",
@@ -3527,7 +3527,7 @@
    "segment": "E",
    "price": 5420000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "00dd50f3cd73",
@@ -3539,9 +3539,9 @@
    "segment": "C",
    "price": 3690000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3760000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "69ec32276c55",
@@ -3553,7 +3553,7 @@
    "segment": "D",
    "price": 4890000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a52d01e6477f",
@@ -3565,7 +3565,7 @@
    "segment": "D",
    "price": 5290000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a26589a1f970",
@@ -3577,9 +3577,9 @@
    "segment": "D",
    "price": 6180000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 6290000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "c48413641a50",
@@ -3591,9 +3591,9 @@
    "segment": "E",
    "price": 8490000,
    "url": "https://www.volvocars.com/tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 8650000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "02ec7e48fedf",
@@ -3605,7 +3605,7 @@
    "segment": "C",
    "price": 2950000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "a5dcaa875657",
@@ -3617,7 +3617,7 @@
    "segment": "D",
    "price": 3390000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "1407a59ab62a",
@@ -3629,7 +3629,7 @@
    "segment": "B",
    "price": 1985000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "796fc24050ef",
@@ -3641,9 +3641,9 @@
    "segment": "B",
    "price": 2140000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2180000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "4ac18fa7550c",
@@ -3655,7 +3655,7 @@
    "segment": "B",
    "price": 2460000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "6f59a1531ad3",
@@ -3667,7 +3667,7 @@
    "segment": "D",
    "price": 3390000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "63438914a131",
@@ -3679,9 +3679,9 @@
    "segment": "D",
    "price": 3690000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 3750000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "7cbee689c77d",
@@ -3693,9 +3693,9 @@
    "segment": "C",
    "price": 2590000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 2640000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "9a39d2c74522",
@@ -3707,7 +3707,7 @@
    "segment": "C",
    "price": 2840000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "fcd8687d1628",
@@ -3719,7 +3719,7 @@
    "segment": "C",
    "price": 3120000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "0adf7ddea6df",
@@ -3731,7 +3731,7 @@
    "segment": "C",
    "price": 2195000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "53452cc9f8df",
@@ -3743,7 +3743,7 @@
    "segment": "D",
    "price": 3740000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00"
+   "seenAt": "2026-12-07T16:44:00+03:00"
   },
   {
    "id": "24e8ea2b130b",
@@ -3755,9 +3755,9 @@
    "segment": "D",
    "price": 4090000,
    "url": "https://www.skoda.com.tr",
-   "seenAt": "2026-12-07T13:36:00+00:00",
+   "seenAt": "2026-12-07T16:44:00+03:00",
    "prevPrice": 4160000,
-   "changedAt": "2026-12-07T13:36:00+00:00"
+   "changedAt": "2026-12-07T16:44:00+03:00"
   }
  ]
 }
