@@ -16,6 +16,7 @@ import json
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib import robotparser
@@ -122,6 +123,8 @@ def fetch_http(session: requests.Session, url: str) -> str | None:
                 return r.text
             if r.status_code in (403, 404, 410):
                 return None
+        except requests.ConnectionError:
+            return None  # alan adı yok / bağlantı kurulamadı: tekrar denemenin anlamı yok
         except requests.RequestException:
             pass
         time.sleep(2 * (attempt + 1))
@@ -138,7 +141,8 @@ def fetch_rendered(url: str) -> str | None:
         with sync_playwright() as p:
             browser = p.chromium.launch()
             page = browser.new_page(user_agent=USER_AGENT, locale="tr-TR")
-            page.goto(url, wait_until="networkidle", timeout=45000)
+            page.goto(url, wait_until="domcontentloaded", timeout=25000)
+            page.wait_for_timeout(4000)  # fiyatların JavaScript ile gelmesi için kısa bekleme
             html = page.content()
             browser.close()
             return html
@@ -308,13 +312,17 @@ def discover_urls(session: requests.Session, brand: dict, cache: dict) -> list[s
             txt = (a["href"] + " " + a.get_text(" ")).lower()
             if urlparse(href).netloc != host or "fiyat" not in txt:
                 continue
+            if re.search(r"teklif|randevu|test-s|sürüş|surus|iletisim|form", txt):
+                continue  # fiyat listesi değil, form/teklif sayfaları
             score = (2 if "liste" in txt else 0) + (1 if "fiyat" in a["href"].lower() else 0)
             scored.append((score, href))
         for _, href in sorted(scored, key=lambda x: -x[0]):
             if href not in found:
                 found.append(href)
+    if not found and html:  # ana sayfa açıldıysa yaygın yolları dene; açılmadıysa vazgeç
+        found = [root.rstrip("/") + p for p in ("/fiyat-listesi", "/fiyatlar")]
     if not found:
-        found = [root.rstrip("/") + p for p in ("/fiyat-listesi", "/fiyatlar", "/fiyat-listesi.html")]
+        return []  # önbelleğe yazma, bir sonraki saat tekrar denensin
     cache[brand["name"]] = found[:3]
     return cache[brand["name"]]
 
@@ -324,8 +332,12 @@ def scrape_brand(session, brand: dict, cache: dict, debug: bool) -> tuple[list[d
     urls = discover_urls(session, brand, cache)
     print(f"  [{name}] sayfalar: {urls}")
     all_items: list[dict] = []
-    last_error = None
+    last_error = None if urls else "ana sayfa açılamadı veya fiyat bağlantısı bulunamadı"
+    deadline = time.time() + 120  # marka başına en fazla 2 dk
     for url in urls:
+        if time.time() > deadline:
+            last_error = "süre doldu"
+            break
         if not allowed(session, url):
             last_error = f"robots.txt izin vermiyor: {url}"
             continue
@@ -334,7 +346,7 @@ def scrape_brand(session, brand: dict, cache: dict, debug: bool) -> tuple[list[d
         raw = []
         if html is not None:
             raw = parser(html, url) if parser else extract_generic(html, url)
-        if not raw:  # düz HTTP boş döndüyse tarayıcıyla dene
+        if not raw and (html is not None or brand.get("render")):  # sayfa var ama fiyat yok -> tarayıcıyla dene
             rendered = fetch_rendered(url)
             if rendered:
                 html = rendered
@@ -385,6 +397,16 @@ def main() -> int:
     session = make_session()
     wanted = {b.lower() for b in args.brand} if args.brand else None
 
+    def work(b):
+        try:
+            return b["name"], scrape_brand(session, b, cache, args.debug)
+        except Exception as e:  # noqa: BLE001  tek marka tüm işi düşürmesin
+            return b["name"], ([], {"sourceUrl": b["root"], "error": f"hata: {e}"})
+
+    todo = [b for b in BRANDS if not wanted or b["name"].lower() in wanted]
+    with ThreadPoolExecutor(max_workers=6) as ex:  # markalar paralel çekilir
+        results = dict(ex.map(work, todo))
+
     kept_items: dict[str, dict] = {}
     brand_info: dict[str, dict] = {}
     ts = now_iso()
@@ -397,10 +419,7 @@ def main() -> int:
             if name in old_brands:
                 brand_info[name] = old_brands[name]
             continue
-        try:
-            new_items, info = scrape_brand(session, brand, cache, args.debug)
-        except Exception as e:  # noqa: BLE001  tek marka tüm işi düşürmesin
-            new_items, info = [], {"sourceUrl": brand["root"], "error": f"hata: {e}"}
+        new_items, info = results[name]
 
         suspicious = bool(old_for_brand) and len(new_items) < DROP_RATIO * len(old_for_brand)
         if new_items and not suspicious:
